@@ -1,10 +1,12 @@
 <p align="center">
-<a href="https://matiasacunia.github.io/"><img src="assets/header.svg" alt="Matías Acuña" width="840" /></a>
+<a href="https://matiasacunia.github.io/MatiasAcunia/"><img src="assets/header.svg" alt="Matías Acuña — Software Discography" width="840" /></a>
 </p>
 
-[Entrar a Software Discography](https://matiasacunia.github.io/)
+[English version](README.en.md) · [Versión interactiva](https://matiasacunia.github.io/MatiasAcunia/)
 
-[English version](README.en.md)
+<p align="center">
+<a href="https://matiasacunia.github.io/MatiasAcunia/player.html"><img src="assets/listen.svg" alt="Banda sonora" width="840" /></a>
+</p>
 
 # Matías Acuña
 
@@ -15,18 +17,6 @@ Estudiante del Tecnólogo en Informática (4.º semestre), orientado al desarrol
 Aprendo construyendo proyectos. Intento partir de un problema concreto, diseñar una solución pequeña, implementarla y mejorarla mediante pruebas e iteraciones. Me interesa tanto el código como las decisiones que lo hacen mantenible.
 
 [GitHub](https://github.com/MatiasAcunia) · [LinkedIn](https://www.linkedin.com/in/mat%C3%ADas-acu%C3%B1a-324763435/) · [matiasacu0408@gmail.com](mailto:matiasacu0408@gmail.com)
-
-## Banda sonora
-
-<p align="center">
-<a href="https://matiasacunia.github.io/"><img src="assets/turntable.svg" alt="Banda sonora" width="300" /></a>
-</p>
-
-[Abrir reproductor](https://matiasacunia.github.io/)
-
-1. [After Hours — Ambient jazz](https://matiasacunia.github.io/?track=after-hours)
-2. [Soft Circuit — Lo-fi instrumental](https://matiasacunia.github.io/?track=soft-circuit)
-3. [Blue Print — Minimal ambient](https://matiasacunia.github.io/?track=blue-print)
 
 ## Discografía
 

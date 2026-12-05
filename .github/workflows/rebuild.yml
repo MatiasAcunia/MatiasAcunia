@@ -5,6 +5,7 @@ on:
     paths:
       - catalog.json
       - build.mjs
+      - animate.py
       - .github/workflows/rebuild.yml
       - audio/**
   workflow_dispatch:
@@ -22,10 +23,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0 CairoSVG==2.8.2
       - run: node build.mjs
+      - run: python animate.py
       - name: Publicar archivos generados
         run: |
-          git add README.md README.en.md index.html en.html assets audio
+          git add README.md README.en.md index.html en.html player.html player-en.html assets audio
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
