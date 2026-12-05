@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/e4f83e49-fdf9-49da-a36e-ad5e43529348
-
 <p align="center">
 <img src="assets/opening.gif" alt="Matías Acuña — Software Discography" width="840" />
 </p>
@@ -13,15 +9,9 @@ https://github.com/user-attachments/assets/e4f83e49-fdf9-49da-a36e-ad5e43529348
 </p>
 
 <details>
-<summary>Banda sonora · 3 pistas</summary>
+<summary><strong>▶ Escuchar la banda sonora</strong> · 3 pistas</summary>
 
-<p align="center">
-<a href="https://matiasacunia.github.io/MatiasAcunia/player.html"><img src="assets/listen.svg" alt="Banda sonora" width="840" /></a>
-</p>
-
-1. [After Hours — Ambient jazz](https://matiasacunia.github.io/MatiasAcunia/player.html?track=after-hours)
-2. [Soft Circuit — Lo-fi instrumental](https://matiasacunia.github.io/MatiasAcunia/player.html?track=soft-circuit)
-3. [Blue Print — Minimal ambient](https://matiasacunia.github.io/MatiasAcunia/player.html?track=blue-print)
+https://github.com/user-attachments/assets/e4f83e49-fdf9-49da-a36e-ad5e43529348
 
 </details>
 

@@ -9,15 +9,9 @@
 </p>
 
 <details>
-<summary>Soundtrack · 3 tracks</summary>
+<summary><strong>▶ Listen to the soundtrack</strong> · 3 tracks</summary>
 
-<p align="center">
-<a href="https://matiasacunia.github.io/MatiasAcunia/player-en.html"><img src="assets/listen-en.svg" alt="Soundtrack" width="840" /></a>
-</p>
-
-1. [After Hours — Ambient jazz](https://matiasacunia.github.io/MatiasAcunia/player-en.html?track=after-hours)
-2. [Soft Circuit — Lo-fi instrumental](https://matiasacunia.github.io/MatiasAcunia/player-en.html?track=soft-circuit)
-3. [Blue Print — Minimal ambient](https://matiasacunia.github.io/MatiasAcunia/player-en.html?track=blue-print)
+https://github.com/user-attachments/assets/e4f83e49-fdf9-49da-a36e-ad5e43529348
 
 </details>
 
