@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/0d6d0ee3-fbbe-452c-8763-b555277c2903
-
 <p align="center">
 <img src="assets/opening.gif" alt="Matías Acuña — Software Discography" width="840" />
 </p>
@@ -12,7 +8,7 @@ https://github.com/user-attachments/assets/0d6d0ee3-fbbe-452c-8763-b555277c2903
 <img src="assets/turntable.svg" alt="Tocadiscos" width="240" />
 </p>
 
-https://github.com/user-attachments/assets/374c1a81-60a8-404c-85fe-e99e77771e22
+https://github.com/user-attachments/assets/0d6d0ee3-fbbe-452c-8763-b555277c2903
 
 # Matías Acuña
 
