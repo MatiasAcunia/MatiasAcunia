@@ -40,3 +40,7 @@ Las contraportadas son textos largos en `liner.es.full` / `liner.en.full`. La la
 ## Portadas animadas en el README
 
 El generador produce SVG `assets/release-*.svg` bilingües con giro temporal de una sola vez, escalonado por edición. Los enlaces conservan el destino del repositorio y `title` contiene la contraportada completa para el tooltip nativo del navegador. La animación se dispara por tiempo; no se afirma que GitHub entregue eventos hover al SVG. La landing conserva el giro real mediante CSS. Los textos se obtienen de `liner.*.full`; el generador rechaza textos que desborden la superficie.
+
+## Contraportadas carbón / edición vinilo
+
+El README utiliza `assets/sleeve-*.svg` (giro temporal) y la landing utiliza `assets/liner-*.svg` (reverso estático con hover CSS). Ambos derivan del mismo diseño, descripción íntegra y acentos del catálogo. Las portadas originales y enlaces se mantienen. Los nombres nuevos evitan reutilizar el SVG anterior almacenado por la caché de imágenes.
