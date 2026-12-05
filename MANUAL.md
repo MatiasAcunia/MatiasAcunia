@@ -36,3 +36,7 @@ El campo `soundtrackAttachment` de `catalog.json` acepta la URL de un video adju
 ## Interacciones y banda sonora
 
 Las contraportadas son textos largos en `liner.es.full` / `liner.en.full`. La landing usa `assets/landing.css` y `assets/landing.js`, fuentes mantenibles no generadas. Las seis pistas se construyen con `node build.mjs`. El adjunto actual del README sigue siendo el anterior hasta reemplazar `soundtrackAttachment` y `soundtrackAttachmentTracks` (no falsear el número de pistas). La landing reproduce las seis pistas. El README de GitHub no admite JavaScript, por lo que los efectos de cursor y los controles de la landing no se pueden insertar allí.
+
+## Portadas animadas en el README
+
+El generador produce SVG `assets/release-*.svg` bilingües con giro temporal de una sola vez, escalonado por edición. Los enlaces conservan el destino del repositorio y `title` contiene la contraportada completa para el tooltip nativo del navegador. La animación se dispara por tiempo; no se afirma que GitHub entregue eventos hover al SVG. La landing conserva el giro real mediante CSS. Los textos se obtienen de `liner.*.full`; el generador rechaza textos que desborden la superficie.

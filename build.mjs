@@ -35,7 +35,31 @@ out[`assets/${p.id}${prefix}.svg`]=svg(408,333,p.title+" — "+loc.short,`<rect 
 const featured=d.projects.find(p=>p.id===d.featured);
 const fi=d.projects.indexOf(featured)+1;
 out[`assets/featured${prefix}.svg`]=svg(840,290,featured.title,`<rect width="840" height="290" rx="4" fill="${dark}"/><rect x=".5" y=".5" width="839" height="289" rx="4" fill="none" stroke="#55574C"/>${disc(293,145,125,featured.paper)}<g transform="translate(17 15)"><rect width="260" height="260" fill="${featured.paper}"/><rect x="8" y="8" width="244" height="244" stroke="${featured.ink}" fill="none" opacity=".32"/>${mono(17,27,"MA / "+String(fi).padStart(2,"0"),11,featured.ink)}${featured.cover.map((v,j)=>text(17,65+j*35,v,Math.min(35,360/v.length),featured.ink,700)).join("")}<g transform="translate(54 104) scale(.74)">${art(featured)}</g>${mono(17,247,"33⅓ RPM / MA–"+String(fi).padStart(2,"0"),9,featured.ink)}</g>${mono(445,31,l.featured.toUpperCase()+" / SIDE A",10)}${text(444,74,featured.title,35,cream,700)}${text(445,98,featured.stack,14,muted)}<path d="M445 115H815" stroke="#5E6054"/>${featured[lang].tracks.slice(0,4).map((v,j)=>mono(445,143+j*29,String(j+1).padStart(2,"0"),11)+text(478,143+j*29,v,15)+`<path d="M445 ${151+j*29}H815" stroke="#393B34"/>`).join("")}${mono(445,270,l.repo.toUpperCase()+" ↗",11)}`);
-const img=(path,alt,w,url)=>`${url?`<a href="${e(url)}">`:""}<img src="${path}" alt="${e(alt)}" width="${w}" />${url?"</a>":""}`;
+// A README image cannot receive hover events. Use a one-shot timed flip plus
+// the browser's native title tooltip. Keep every anchor pointed at its public repo.
+const img=(path,alt,w,url,tip)=>`${url?`<a href="${e(url)}"${tip?` title="${e(tip)}"`:""}>`:""}<img src="${path}" alt="${e(alt)}" width="${w}"${tip?` title="${e(tip)}"`:""} />${url?"</a>":""}`;
+const releaseArt=p=>{
+ const isFeatured=p.id===d.featured,w=isFeatured?840:408,h=isFeatured?290:333,number=d.projects.indexOf(p)+1;
+ const orig=out[`assets/${isFeatured?"featured":p.id}${prefix}.svg`],front=orig.slice(orig.indexOf("<title>")+7);
+ const frontArt=front.slice(front.indexOf("</title>")+8,front.lastIndexOf("</svg>"));
+ const prose=p.liner?.[lang]?.full||p[lang].detail, pad=isFeatured?28:20;
+ const maxWidth=w-pad*2, top=isFeatured?91:86, bottom=h-37;
+ function wrap(value,size){
+   const width=value=>[...value].reduce((sum,c)=>sum+(/[ilI.,:;!|']/u.test(c)?.28:/[MW@%]/u.test(c)?.85:/[A-ZÁÉÍÓÚÑ]/u.test(c)?.68:c===" "?.31:.53)*size,0);
+   const lines=[];let line="";
+   for(const word of value.split(/\s+/)){const next=line?line+" "+word:word;if(line&&width(next)>maxWidth){lines.push(line);line=word}else line=next}if(line)lines.push(line);return lines;
+ }
+ let size=isFeatured?17:14,lines=wrap(prose,size);
+ while(lines.length*size*1.38>bottom-top&&size>11){size-=.5;lines=wrap(prose,size)}
+ if(lines.length*size*1.38>bottom-top)throw Error("Liner notes exceed sleeve: "+p.id);
+ const back=`<rect width="${w}" height="${h}" rx="3" fill="#e9e2d3"/><rect x="7" y="7" width="${w-14}" height="${h-14}" rx="2" fill="none" stroke="#a69b83" stroke-width=".8"/><rect x="${pad}" y="15" width="4" height="14" fill="${p.paper}"/>${mono(pad+12,26,"MA–"+String(number).padStart(2,"0")+" / SIDE B",10,"#5a574c")}<path d="M${pad} 37H${w-pad}" stroke="#a69b83"/><text x="${pad}" y="68" font-family="Georgia, Times New Roman, serif" font-weight="700" font-size="${isFeatured?30:24}" fill="#262820">${e(p.title)}</text>${lines.map((line,i)=>`<text x="${pad}" y="${top+i*size*1.38}" font-family="Georgia, Times New Roman, serif" font-size="${size}" fill="#262820">${e(line)}</text>`).join("")}<path d="M${pad} ${h-31}H${w-pad}" stroke="#a69b83"/>${mono(pad,h-14,p.stack,9,"#5a574c")}`;
+ const delay=(number-1)*5,dur=22;
+ const scale=`<animateTransform attributeName="transform" type="scale" values="1 1;1 1;0.008 1;1 1;1 1;0.008 1;1 1;1 1" keyTimes="0;0.18;0.20;0.22;0.94;0.96;0.98;1" begin="${delay}s" dur="${dur}s" repeatCount="1" fill="freeze"/>`;
+ const opacity=(isBack)=>`<animate attributeName="opacity" values="${isBack?"0;1;0;0":"1;0;1;1"}" keyTimes="0;0.20;0.96;1" calcMode="discrete" begin="${delay}s" dur="${dur}s" repeatCount="1" fill="freeze"/>`;
+ const name=`assets/release-${p.id}${prefix}.svg`;
+ out[name]=svg(w,h,p.title+" — "+l.notes,`<style>@media(prefers-reduced-motion:reduce){.turning{display:none}.still{display:inline!important}}</style><g class="still" display="none">${frontArt}</g><g class="turning" transform="translate(${w/2} 0)"><g>${scale}<g transform="translate(${-w/2} 0)"><g opacity="1">${opacity(false)}${frontArt}</g><g opacity="0">${opacity(true)}${back}</g></g></g></g>`);
+ return img(name,p.title,isFeatured?840:400,p.url,prose);
+};
 const center=x=>`<p align="center">\n${x}\n</p>`;
 const site="https://matiasacunia.github.io/MatiasAcunia/"+(lang==="es"?"":"en.html");
 const player="https://matiasacunia.github.io/MatiasAcunia/"+(lang==="es"?"player.html":"player-en.html");
@@ -45,9 +69,9 @@ const es=lang==="es";
 const nav=es?[["Discografía","discografía"],["Tecnologías","tecnologías-y-herramientas"],["Próximos proyectos","próximos-proyectos"],["Contacto","conectemos"]]:[["Discography","discography"],["Technologies","technologies-and-tools"],["Upcoming projects","upcoming-projects"],["Contact","contact"]];
 const audioAttachment=d.soundtrackAttachment;if(audioAttachment&&!/^https:\/\/github\.com\/user-attachments\/assets\/[a-f0-9-]+$/i.test(audioAttachment))throw Error("Invalid soundtrack attachment URL");
 const sound=audioAttachment?`<table><tr>\n<td width="55%" align="left" valign="middle">${img("assets/turntable.svg",es?"Tocadiscos":"Turntable",440)}</td>\n<td width="45%" align="center" valign="middle"><strong>${es?"Escuchá mientras recorrés mi perfil":"Listen while exploring my profile"}</strong><br><video src="${e(audioAttachment)}" title="${es?"Escuchá mientras recorrés mi perfil":"Listen while exploring my profile"}" controls autoplay playsinline width="300" height="72" preload="auto"></video></td>\n</tr></table>`:`<p align="left">${img("assets/turntable.svg",es?"Tocadiscos":"Turntable",440)}</p>\n\n${music}`;
-const md=[center(img(`assets/opening${prefix}.gif`,d.name+" — Software Discography",840)),`[${l.other}](${es?"README.en.md":"README.md"})`,sound,`# ${d.name}`,`**${l.subtitle}**`,l.intro,links,`## ${l.collection}`,center(img(`assets/featured${prefix}.svg`,featured.title,840,featured.url))];
+const md=[center(img(`assets/opening${prefix}.gif`,d.name+" — Software Discography",840)),`[${l.other}](${es?"README.en.md":"README.md"})`,sound,`# ${d.name}`,`**${l.subtitle}**`,l.intro,links,`## ${l.collection}`,center(releaseArt(featured))];
 const other=d.projects.filter(p=>p.id!==d.featured);
-for(let i=0;i<other.length;i+=2)md.push(center(other.slice(i,i+2).map(p=>img(`assets/${p.id}${prefix}.svg`,p.title,400,p.url)).join("\n")));
+for(let i=0;i<other.length;i+=2)md.push(center(other.slice(i,i+2).map(releaseArt).join("\n")));
 md.push(`## ${l.stack}`,"| "+(lang==="es"?"Categoría | Tecnologías":"Category | Technologies")+" |\n|---|---|\n"+l.category.map((x,i)=>`| ${x} | ${values[i]} |`).join("\n"),`## ${l.focus}`,l.focusText,`## ${es?"Próximos proyectos":"Upcoming projects"}`,es?"Ideas y objetivos de aprendizaje, no lanzamientos completados.":"Learning goals and ideas, not completed releases.",...(d.future?.[lang]||[]).map(x=>`<details>\n<summary>${e(x.title)}</summary>\n\n${x.text}\n\n</details>`),`## ${l.contact}`,links);
 out[`assets/listen${prefix}.svg`]=svg(840,102,l.sound,`<rect width="840" height="102" rx="4" fill="#22251e"/><rect x=".5" y=".5" width="839" height="101" rx="4" stroke="#525448" fill="none"/>${disc(57,51,38,"#C66A40",true)}${mono(112,26,"MA / SOUNDTRACK",10)}${text(111,55,lang==="es"?"Escuchar la banda sonora":"Listen to the soundtrack",23,cream,700)}${text(112,78,d.playlist.length+(lang==="es"?" pistas · Reproducción en el navegador":" tracks · Listen in your browser"),13,muted)}<circle cx="782" cy="51" r="25" fill="#D5A16E"/><path d="M775 40L775 62L793 51Z" fill="#171916"/>`);
 out[lang==="es"?"README.md":"README.en.md"]=md.join("\n\n")+"\n";
