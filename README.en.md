@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://matiasacunia.github.io/MatiasAcunia/en.html"><img src="assets/header-en.svg" alt="Matías Acuña — Software Discography" width="840" /></a>
+<a href="https://matiasacunia.github.io/MatiasAcunia/en.html"><img src="assets/opening-en.gif" alt="Matías Acuña — Software Discography" width="840" /></a>
 </p>
 
 [Versión en español](README.md) · [Interactive edition](https://matiasacunia.github.io/MatiasAcunia/en.html)
