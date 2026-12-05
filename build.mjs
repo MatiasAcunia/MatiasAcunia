@@ -40,24 +40,45 @@ out[`assets/featured${prefix}.svg`]=svg(840,290,featured.title,`<rect width="840
 const img=(path,alt,w,url,tip)=>`${url?`<a href="${e(url)}"${tip?` title="${e(tip)}"`:""}>`:""}<img src="${path}" alt="${e(alt)}" width="${w}"${tip?` title="${e(tip)}"`:""} />${url?"</a>":""}`;
 const releaseArt=p=>{
  const isFeatured=p.id===d.featured,w=isFeatured?840:408,h=isFeatured?290:333,number=d.projects.indexOf(p)+1;
- const orig=out[`assets/${isFeatured?"featured":p.id}${prefix}.svg`],front=orig.slice(orig.indexOf("<title>")+7);
- const frontArt=front.slice(front.indexOf("</title>")+8,front.lastIndexOf("</svg>"));
- const prose=p.liner?.[lang]?.full||p[lang].detail, pad=isFeatured?28:20;
- const maxWidth=w-pad*2, top=isFeatured?91:86, bottom=h-37;
- function wrap(value,size){
-   const width=value=>[...value].reduce((sum,c)=>sum+(/[ilI.,:;!|']/u.test(c)?.28:/[MW@%]/u.test(c)?.85:/[A-ZÁÉÍÓÚÑ]/u.test(c)?.68:c===" "?.31:.53)*size,0);
-   const lines=[];let line="";
-   for(const word of value.split(/\s+/)){const next=line?line+" "+word:word;if(line&&width(next)>maxWidth){lines.push(line);line=word}else line=next}if(line)lines.push(line);return lines;
+ const orig=out["assets/"+(isFeatured?"featured":p.id)+prefix+".svg"];
+ const frontArt=orig.slice(orig.indexOf("</title>")+8,orig.lastIndexOf("</svg>"));
+ const prose=p.liner?.[lang]?.full||p[lang].detail, pad=isFeatured?31:22;
+ const n=String(number).padStart(2,"0");
+ // Use two editorial paragraphs, retaining the entire original description.
+ const sentences=prose.match(/[^.!?]+[.!?]+(?:\s+|$)|[^.!?]+$/g)||[prose];
+ let cut=1;
+ while(cut<sentences.length-1 && sentences.slice(0,cut).join("").length<prose.length*.43)cut++;
+ const paras=sentences.length>1?[sentences.slice(0,cut).join("").trim(),sentences.slice(cut).join("").trim()]:[prose];
+ function wrap(value,size,maxWidth){
+   const width=v=>[...v].reduce((sum,c)=>sum+(/[ilI.,:;!|']/u.test(c)?.29:/[MW@%]/u.test(c)?.89:/[A-ZÁÉÍÓÚÑ]/u.test(c)?.69:c===" "?.32:.54)*size,0);
+   const rows=[];let line="";
+   for(const word of value.split(/\s+/)){const next=line?line+" "+word:word;if(line&&width(next)>maxWidth){rows.push(line);line=word}else line=next}if(line)rows.push(line);return rows;
  }
- let size=isFeatured?17:14,lines=wrap(prose,size);
- while(lines.length*size*1.38>bottom-top&&size>11){size-=.5;lines=wrap(prose,size)}
- if(lines.length*size*1.38>bottom-top)throw Error("Liner notes exceed sleeve: "+p.id);
- const back=`<rect width="${w}" height="${h}" rx="3" fill="#e9e2d3"/><rect x="7" y="7" width="${w-14}" height="${h-14}" rx="2" fill="none" stroke="#a69b83" stroke-width=".8"/><rect x="${pad}" y="15" width="4" height="14" fill="${p.paper}"/>${mono(pad+12,26,"MA–"+String(number).padStart(2,"0")+" / SIDE B",10,"#5a574c")}<path d="M${pad} 37H${w-pad}" stroke="#a69b83"/><text x="${pad}" y="68" font-family="Georgia, Times New Roman, serif" font-weight="700" font-size="${isFeatured?30:24}" fill="#262820">${e(p.title)}</text>${lines.map((line,i)=>`<text x="${pad}" y="${top+i*size*1.38}" font-family="Georgia, Times New Roman, serif" font-size="${size}" fill="#262820">${e(line)}</text>`).join("")}<path d="M${pad} ${h-31}H${w-pad}" stroke="#a69b83"/>${mono(pad,h-14,p.stack,9,"#5a574c")}`;
- const delay=(number-1)*5,dur=22;
- const scale=`<animateTransform attributeName="transform" type="scale" values="1 1;1 1;0.008 1;1 1;1 1;0.008 1;1 1;1 1" keyTimes="0;0.18;0.20;0.22;0.94;0.96;0.98;1" begin="${delay}s" dur="${dur}s" repeatCount="1" fill="freeze"/>`;
- const opacity=(isBack)=>`<animate attributeName="opacity" values="${isBack?"0;1;0;0":"1;0;1;1"}" keyTimes="0;0.20;0.96;1" calcMode="discrete" begin="${delay}s" dur="${dur}s" repeatCount="1" fill="freeze"/>`;
- const name=`assets/release-${p.id}${prefix}.svg`;
- out[name]=svg(w,h,p.title+" — "+l.notes,`<style>@media(prefers-reduced-motion:reduce){.turning{display:none}.still{display:inline!important}}</style><g class="still" display="none">${frontArt}</g><g class="turning" transform="translate(${w/2} 0)"><g>${scale}<g transform="translate(${-w/2} 0)"><g opacity="1">${opacity(false)}${frontArt}</g><g opacity="0">${opacity(true)}${back}</g></g></g></g>`);
+ const bodyTop=isFeatured?108:100,bodyBottom=h-43,footerY=h-31;
+ const maxWidth=w-pad*2-6;
+ let size=isFeatured?15.5:13.3,rows;
+ const layout=()=>paras.map(v=>wrap(v,size,maxWidth));
+ rows=layout();
+ const height=()=>rows.reduce((n,r)=>n+r.length,0)*size*1.34+(rows.length-1)*size*.65;
+ while(height()>bodyBottom-bodyTop+size&&size>10.5){size-=.25;rows=layout()}
+ if(height()>bodyBottom-bodyTop+size)throw Error("Liner notes exceed sleeve: "+p.id);
+ let cursor=bodyTop;
+ const copy=rows.map((r,idx)=>{const lines=r.map(line=>{const y=cursor;cursor+=size*1.34;return '<text x="'+pad+'" y="'+y+'" font-family="Georgia, Times New Roman, serif" font-size="'+size+'" fill="#e9e2d3">'+e(line)+'</text>'}).join("");cursor+=size*.65;return lines}).join("");
+ const headerH=isFeatured?79:75;
+ const titleSize=isFeatured?31:Math.min(26,390/p.title.length);
+ const accents='<g opacity=".22">'+Array.from({length:5},(_,j)=>'<circle cx="'+(w-22)+'" cy="3" r="'+(27+j*11)+'" fill="none" stroke="'+p.ink+'" stroke-width="1"/>').join("")+'</g>';
+ const barcode=Array.from({length:23},(_,j)=>'<rect x="'+(w-pad-62+j*2.65)+'" y="'+(h-22)+'" width="'+(j%4===0?1.9:.8)+'" height="10" fill="#b9b4a7"/>').join("");
+ const back='<rect width="'+w+'" height="'+h+'" rx="4" fill="#20231e"/><rect x=".5" y=".5" width="'+(w-1)+'" height="'+(h-1)+'" rx="4" fill="none" stroke="#53564a"/><defs><clipPath id="jacket"><rect width="'+w+'" height="'+headerH+'" rx="3"/></clipPath></defs><g clip-path="url(#jacket)"><rect width="'+w+'" height="'+headerH+'" fill="'+p.paper+'"/>'+accents+mono(pad,23,"MA–"+n+"   /   SIDE B",10,p.ink)+'<text x="'+pad+'" y="'+(headerH-16)+'" font-family="Georgia, Times New Roman, serif" font-size="'+titleSize+'" font-weight="700" letter-spacing="-.6" fill="'+p.ink+'">'+e(p.title)+'</text></g><path d="M'+pad+' '+(headerH+8)+'H'+(w-pad)+'" stroke="'+p.paper+'" stroke-opacity=".65"/>'+copy+'<path d="M'+pad+' '+footerY+'H'+(w-pad)+'" stroke="#505347"/>'+mono(pad,h-12,p.stack,9,"#b9b4a7")+barcode;
+ // A slower eased turn: accelerate toward the edge, decelerate into the next face.
+ // The dark edge and passing highlight give the flat SVG the look of a physical sleeve.
+ const delay=(number-1)*5,dur=25;
+ const keyTimes="0;0.14;0.16;0.18;0.92;0.94;0.96;1";
+ const spline="0 0 1 1;0.42 0 0.85 0.75;0.15 0.25 0.58 1;0 0 1 1;0.42 0 0.85 0.75;0.15 0.25 0.58 1;0 0 1 1";
+ const scale='<animateTransform attributeName="transform" type="scale" values="1 1;1 1;0.008 .984;1 1;1 1;0.008 .984;1 1;1 1" keyTimes="'+keyTimes+'" calcMode="spline" keySplines="'+spline+'" begin="'+delay+'s" dur="'+dur+'s" repeatCount="1" fill="freeze"/>';
+ const opacity=isBack=>'<animate attributeName="opacity" values="'+(isBack?"0;1;0;0":"1;0;1;1")+'" keyTimes="0;0.16;0.94;1" calcMode="discrete" begin="'+delay+'s" dur="'+dur+'s" repeatCount="1" fill="freeze"/>';
+ const shade='<rect width="'+w+'" height="'+h+'" rx="4" fill="#0b0c0a" opacity="0"><animate attributeName="opacity" values="0;0;.48;0;0;.48;0;0" keyTimes="'+keyTimes+'" calcMode="spline" keySplines="'+spline+'" begin="'+delay+'s" dur="'+dur+'s" repeatCount="1" fill="freeze"/></rect>';
+ const name="assets/release-"+p.id+prefix+".svg";
+ out[name]=svg(w,h,p.title+" — "+l.notes,'<style>@media(prefers-reduced-motion:reduce){.turning{display:none}.still{display:inline!important}}</style><g class="still" display="none">'+frontArt+'</g><g class="turning" transform="translate('+w/2+' '+h/2+')"><g>'+scale+'<g transform="translate('+(-w/2)+' '+(-h/2)+')"><g opacity="1">'+opacity(false)+frontArt+'</g><g opacity="0">'+opacity(true)+back+'</g>'+shade+'</g></g></g>');
  return img(name,p.title,isFeatured?840:400,p.url,prose);
 };
 const center=x=>`<p align="center">\n${x}\n</p>`;
