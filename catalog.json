@@ -43,12 +43,14 @@
         "es": {
           "problem": "Evitar reimplementar la lógica de stock y consultas en cada aplicación.",
           "design": "Una biblioteca con API pública, persistencia basada en movimientos y adaptadores de datos. El dashboard demuestra cómo consumirla.",
-          "verify": "Ejemplos reproducibles y pruebas automatizadas de transacciones, filtros, persistencia y estadísticas."
+          "verify": "Ejemplos reproducibles y pruebas automatizadas de transacciones, filtros, persistencia y estadísticas.",
+          "full": "InventoryKit nació como una forma de reutilizar operaciones que suelen repetirse en aplicaciones de gestión: registrar productos, entradas, salidas y ajustes, consultar existencias y analizar movimientos. Su persistencia SQLite conserva un historial de eventos, lo que permite reconstruir stock a partir de los movimientos registrados. La biblioteca separa la API pública, el almacenamiento, la construcción de consultas, la integración de fuentes externas y las estadísticas. El dashboard de demostración consume esa misma API, en lugar de duplicar la lógica de negocio. En el trabajo grupal me concentré en el diseño de la arquitectura, el motor de consultas y la integración de los componentes. El proyecto incluye ejemplos y pruebas automatizadas para comprobar contratos, transacciones, persistencia, filtros y análisis."
         },
         "en": {
           "problem": "Avoid reimplementing stock and query logic in every application.",
           "design": "A library with a public API, event-based persistence and data adapters. The dashboard demonstrates its use.",
-          "verify": "Reproducible examples and automated tests covering transactions, filters, persistence and statistics."
+          "verify": "Reproducible examples and automated tests covering transactions, filters, persistence and statistics.",
+          "full": "InventoryKit began as a way to reuse operations that recur in management applications: registering products, receipts, removals and adjustments, querying stock and analyzing movements. Its SQLite persistence preserves an event history, allowing stock to be reconstructed from recorded movements. The library separates its public API, storage, query construction, external data integration and statistics. The demonstration dashboard consumes the same API rather than duplicating business logic. My contribution to the group project focused on architecture, the query engine and component integration. The repository includes examples and automated tests covering contracts, transactions, persistence, filters and analytics."
         },
         "links": [
           {
@@ -110,12 +112,14 @@
         "es": {
           "problem": "Comprender las estructuras de datos a partir de su implementación, no solo de su API.",
           "design": "Java, especificaciones de tipos abstractos y organización por estructuras.",
-          "verify": "Pruebas unitarias con JUnit y evolución incremental según la hoja de ruta."
+          "verify": "Pruebas unitarias con JUnit y evolución incremental según la hoja de ruta.",
+          "full": "MaccasDSA es un proyecto personal para estudiar los fundamentos de la programación mediante implementaciones propias en Java. En lugar de limitarme a utilizar las colecciones de la biblioteca estándar, trabajo con representaciones internas, operaciones, invariantes y casos límite de los tipos abstractos de datos. El repositorio organiza las implementaciones y sus pruebas, y documenta las estructuras y la aplicabilidad de los algoritmos. Maven y JUnit permiten construir y verificar el comportamiento de cada componente. El objetivo es mejorar mi criterio para elegir estructuras y analizar su complejidad, no simplemente acumular ejercicios. Es un proyecto en evolución, con una hoja de ruta que separa lo disponible de las próximas incorporaciones."
         },
         "en": {
           "problem": "Understand data structures through their implementation, not only their API.",
           "design": "Java implementations organized around abstract data type specifications.",
-          "verify": "JUnit unit tests and incremental work guided by the roadmap."
+          "verify": "JUnit unit tests and incremental work guided by the roadmap.",
+          "full": "MaccasDSA is a personal project for studying programming fundamentals through my own Java implementations. Rather than only using standard library collections, I work with internal representations, operations, invariants and edge cases of abstract data types. The repository organizes implementations and tests and documents data structures and algorithm applicability. Maven and JUnit support building and verifying components. The goal is to improve my judgment when selecting structures and analyzing complexity, not merely accumulate exercises. It is an evolving project with a roadmap distinguishing existing work from future additions."
         },
         "links": [
           {
@@ -177,12 +181,14 @@
         "es": {
           "problem": "Gestionar estudiantes, cursos e inscripciones sobre una base documental.",
           "design": "Separación entre acceso a MongoDB, servicios de negocio e interfaz de consola.",
-          "verify": "El README explica la configuración y la ejecución. No se atribuye cobertura de pruebas no comprobada."
+          "verify": "El README explica la configuración y la ejecución. No se atribuye cobertura de pruebas no comprobada.",
+          "full": "Este proyecto académico modela la gestión de estudiantes, cursos e inscripciones mediante una aplicación de consola en Java y una base de datos MongoDB. El interés técnico está en separar la interfaz de usuario de las operaciones de negocio y del acceso a persistencia documental. El diseño permite trabajar con entidades y relaciones propias del dominio académico sin acoplar todas las operaciones a una única clase. El repositorio utiliza Maven para gestionar dependencias, y su documentación describe la configuración de la conexión a MongoDB. Fue una oportunidad para aplicar conceptos de persistencia, organización de código y modelado de datos fuera de una base relacional."
         },
         "en": {
           "problem": "Manage students, courses and enrollment with a document database.",
           "design": "Separate MongoDB access, business services and the console interface.",
-          "verify": "The README describes configuration and execution; no unverified test coverage is claimed."
+          "verify": "The README describes configuration and execution; no unverified test coverage is claimed.",
+          "full": "This academic project models students, courses and enrollment using a Java console application and MongoDB. Its technical focus is separating user interaction, business operations and document persistence. The design supports domain entities and relationships without coupling every operation to a single class. The repository uses Maven to manage dependencies, and its documentation describes MongoDB connection configuration. It provided an opportunity to apply persistence, code organization and data modeling concepts outside a relational database."
         },
         "links": [
           {
@@ -239,12 +245,14 @@
         "es": {
           "problem": "Modelar las operaciones de un editor mediante tipos abstractos de datos.",
           "design": "Módulos de texto, línea, diccionario y editor con interfaces separadas.",
-          "verify": "Compilación con Make y archivos de entrada incluidos en el repositorio."
+          "verify": "Compilación con Make y archivos de entrada incluidos en el repositorio.",
+          "full": "Este editor de texto académico fue desarrollado en C++ para practicar diseño modular y tipos abstractos de datos. El problema se descompone en módulos especializados para el editor, el texto, las líneas y el diccionario. Cada módulo separa sus declaraciones de su implementación, y las operaciones del programa se construyen a partir de esas interfaces. El proyecto utiliza Make para organizar la compilación e incluye archivos de entrada para explorar su funcionamiento. Su valor está en el trabajo con representaciones y contratos de bajo nivel, así como en comprender cómo las estructuras de datos condicionan el diseño y el comportamiento de una aplicación."
         },
         "en": {
           "problem": "Model text editor operations using abstract data types.",
           "design": "Text, line, dictionary and editor modules with separate interfaces.",
-          "verify": "Make-based build and input files included in the repository."
+          "verify": "Make-based build and input files included in the repository.",
+          "full": "This academic C++ text editor was developed to practice modular design and abstract data types. The problem is divided into specialized editor, text, line and dictionary modules. Each module separates declarations from implementation, and program operations build on these interfaces. The project uses Make to organize compilation and includes input files for exploring its behavior. Its value lies in working with low-level representations and contracts, and understanding how data structures shape an application's design and behavior."
         },
         "links": [
           {
@@ -306,12 +314,14 @@
         "es": {
           "problem": "Automatizar consultas institucionales sin ocultar los casos que requieren revisión humana.",
           "design": "Procesador Python, flujo n8n, base documental y validación explícita de resultados.",
-          "verify": "Documentación de pruebas y pruebas del procesador."
+          "verify": "Documentación de pruebas y pruebas del procesador.",
+          "full": "Este proyecto integrador explora la automatización de consultas institucionales utilizando Python, n8n y Gemini. La propuesta combina un flujo de procesamiento, una base documental y una etapa de validación, de forma que las consultas que no pueden resolverse adecuadamente se deriven a revisión humana. El código separa el procesamiento, las llamadas HTTP, la validación y la persistencia de resultados; el repositorio también contiene el workflow de n8n, documentación de diseño y pruebas del procesador. El interés principal es tratar el modelo como un componente de un sistema verificable, en lugar de confiar únicamente en una respuesta generada. El proyecto permanece en desarrollo."
         },
         "en": {
           "problem": "Automate institutional inquiries without hiding cases requiring human review.",
           "design": "Python processor, n8n workflow, knowledge base and explicit result validation.",
-          "verify": "Testing documentation and processor tests."
+          "verify": "Testing documentation and processor tests.",
+          "full": "This integrative project explores institutional inquiry automation using Python, n8n and Gemini. It combines a processing workflow, a document knowledge base and validation so that inquiries that cannot be resolved adequately can be escalated for human review. The code separates processing, HTTP calls, validation and result persistence; the repository also contains the n8n workflow, design documentation and processor tests. Its primary interest is treating the model as a component of a verifiable system rather than relying solely on a generated answer. The project remains in development."
         },
         "links": [
           {
@@ -362,6 +372,30 @@
       "bpm": 66,
       "root": 50,
       "mode": 2
+    },
+    {
+      "id": "warm-cache",
+      "title": "Warm Cache",
+      "style": "Late-night instrumental",
+      "bpm": 82,
+      "root": 53,
+      "mode": 1
+    },
+    {
+      "id": "paper-trails",
+      "title": "Paper Trails",
+      "style": "Ambient keys",
+      "bpm": 70,
+      "root": 43,
+      "mode": 2
+    },
+    {
+      "id": "last-commit",
+      "title": "Last Commit",
+      "style": "Downtempo",
+      "bpm": 92,
+      "root": 46,
+      "mode": 0
     }
   ],
   "future": {
@@ -394,5 +428,6 @@
       }
     ]
   },
-  "soundtrackAttachment": "https://github.com/user-attachments/assets/e4f83e49-fdf9-49da-a36e-ad5e43529348"
+  "soundtrackAttachment": "https://github.com/user-attachments/assets/e4f83e49-fdf9-49da-a36e-ad5e43529348",
+  "soundtrackAttachmentTracks": 3
 }

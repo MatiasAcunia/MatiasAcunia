@@ -52,11 +52,7 @@ Cada edición incluye el problema, la solución y los componentes técnicos.
 <details>
 <summary>MA–01 · InventoryKit — abrir contraportada</summary>
 
-<p align="center">
-<img src="assets/back-inventorykit.svg" alt="InventoryKit" width="840" />
-</p>
-
-Biblioteca reutilizable de Python para gestionar inventarios. Persistencia SQLite basada en eventos, consultas dinámicas, fuentes externas y análisis estadístico. Mi aporte se centró en la arquitectura, el motor de consultas y la integración técnica del equipo.
+InventoryKit nació como una forma de reutilizar operaciones que suelen repetirse en aplicaciones de gestión: registrar productos, entradas, salidas y ajustes, consultar existencias y analizar movimientos. Su persistencia SQLite conserva un historial de eventos, lo que permite reconstruir stock a partir de los movimientos registrados. La biblioteca separa la API pública, el almacenamiento, la construcción de consultas, la integración de fuentes externas y las estadísticas. El dashboard de demostración consume esa misma API, en lugar de duplicar la lógica de negocio. En el trabajo grupal me concentré en el diseño de la arquitectura, el motor de consultas y la integración de los componentes. El proyecto incluye ejemplos y pruebas automatizadas para comprobar contratos, transacciones, persistencia, filtros y análisis.
 
 <details>
 <summary>01 / Problema y arquitectura</summary>
@@ -85,11 +81,7 @@ Ejemplos reproducibles y pruebas automatizadas de transacciones, filtros, persis
 <details>
 <summary>MA–02 · MaccasDSA — abrir contraportada</summary>
 
-<p align="center">
-<img src="assets/back-maccasdsa.svg" alt="MaccasDSA" width="840" />
-</p>
-
-Proyecto personal en Java 21 para implementar estructuras de datos, estudiar complejidad y verificar comportamiento con JUnit.
+MaccasDSA es un proyecto personal para estudiar los fundamentos de la programación mediante implementaciones propias en Java. En lugar de limitarme a utilizar las colecciones de la biblioteca estándar, trabajo con representaciones internas, operaciones, invariantes y casos límite de los tipos abstractos de datos. El repositorio organiza las implementaciones y sus pruebas, y documenta las estructuras y la aplicabilidad de los algoritmos. Maven y JUnit permiten construir y verificar el comportamiento de cada componente. El objetivo es mejorar mi criterio para elegir estructuras y analizar su complejidad, no simplemente acumular ejercicios. Es un proyecto en evolución, con una hoja de ruta que separa lo disponible de las próximas incorporaciones.
 
 <details>
 <summary>01 / Problema y arquitectura</summary>
@@ -118,11 +110,7 @@ Pruebas unitarias con JUnit y evolución incremental según la hoja de ruta.
 <details>
 <summary>MA–03 · Gestión académica — abrir contraportada</summary>
 
-<p align="center">
-<img src="assets/back-gestion-academica.svg" alt="Gestión académica" width="840" />
-</p>
-
-Aplicación de consola que separa persistencia documental, lógica de negocio e interfaz de usuario para gestionar estudiantes, cursos e inscripciones.
+Este proyecto académico modela la gestión de estudiantes, cursos e inscripciones mediante una aplicación de consola en Java y una base de datos MongoDB. El interés técnico está en separar la interfaz de usuario de las operaciones de negocio y del acceso a persistencia documental. El diseño permite trabajar con entidades y relaciones propias del dominio académico sin acoplar todas las operaciones a una única clase. El repositorio utiliza Maven para gestionar dependencias, y su documentación describe la configuración de la conexión a MongoDB. Fue una oportunidad para aplicar conceptos de persistencia, organización de código y modelado de datos fuera de una base relacional.
 
 <details>
 <summary>01 / Problema y arquitectura</summary>
@@ -151,11 +139,7 @@ El README explica la configuración y la ejecución. No se atribuye cobertura de
 <details>
 <summary>MA–04 · Editor de texto — abrir contraportada</summary>
 
-<p align="center">
-<img src="assets/back-editor-texto.svg" alt="Editor de texto" width="840" />
-</p>
-
-Editor de texto basado en tipos abstractos de datos, con módulos independientes para editor, texto, líneas y diccionario.
+Este editor de texto académico fue desarrollado en C++ para practicar diseño modular y tipos abstractos de datos. El problema se descompone en módulos especializados para el editor, el texto, las líneas y el diccionario. Cada módulo separa sus declaraciones de su implementación, y las operaciones del programa se construyen a partir de esas interfaces. El proyecto utiliza Make para organizar la compilación e incluye archivos de entrada para explorar su funcionamiento. Su valor está en el trabajo con representaciones y contratos de bajo nivel, así como en comprender cómo las estructuras de datos condicionan el diseño y el comportamiento de una aplicación.
 
 <details>
 <summary>01 / Problema y arquitectura</summary>
@@ -184,11 +168,7 @@ Compilación con Make y archivos de entrada incluidos en el repositorio.
 <details>
 <summary>MA–05 · Consultas UTEC — abrir contraportada</summary>
 
-<p align="center">
-<img src="assets/back-consultas-utec.svg" alt="Consultas UTEC" width="840" />
-</p>
-
-Proyecto integrador de UTEC que conecta Python, n8n y Gemini para procesar consultas institucionales, validar resultados y derivar casos a revisión humana.
+Este proyecto integrador explora la automatización de consultas institucionales utilizando Python, n8n y Gemini. La propuesta combina un flujo de procesamiento, una base documental y una etapa de validación, de forma que las consultas que no pueden resolverse adecuadamente se deriven a revisión humana. El código separa el procesamiento, las llamadas HTTP, la validación y la persistencia de resultados; el repositorio también contiene el workflow de n8n, documentación de diseño y pruebas del procesador. El interés principal es tratar el modelo como un componente de un sistema verificable, en lugar de confiar únicamente en una respuesta generada. El proyecto permanece en desarrollo.
 
 <details>
 <summary>01 / Problema y arquitectura</summary>

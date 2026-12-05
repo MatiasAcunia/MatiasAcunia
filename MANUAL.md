@@ -32,3 +32,7 @@ Abrí `index.html` en tu navegador. Se intenta autoplay, pero si el navegador lo
 ## Banda sonora integrada en GitHub
 
 El campo `soundtrackAttachment` de `catalog.json` acepta la URL de un video adjuntado mediante el editor de GitHub (https://github.com/user-attachments/assets/...). Subí únicamente una composición propia o autorizada. Con esa URL se genera un reproductor nativo mediante una URL aislada en Markdown. Sin URL, la banda sonora se mantiene desplegable y sus enlaces son opcionales. El reproductor nativo requiere interacción del visitante; no se promete autoplay. Los detalles técnicos de cada proyecto se mantienen en `liner`, y los objetivos futuros en `future`. No añadir repositorios privados ni nombres privados a estos campos públicos.
+
+## Interacciones y banda sonora
+
+Las contraportadas son textos largos en `liner.es.full` / `liner.en.full`. La landing usa `assets/landing.css` y `assets/landing.js`, fuentes mantenibles no generadas. Las seis pistas se construyen con `node build.mjs`. El adjunto actual del README sigue siendo el anterior hasta reemplazar `soundtrackAttachment` y `soundtrackAttachmentTracks` (no falsear el número de pistas). La landing reproduce las seis pistas. El README de GitHub no admite JavaScript, por lo que los efectos de cursor y los controles de la landing no se pueden insertar allí.

@@ -52,11 +52,7 @@ Each edition describes the problem, solution and technical components.
 <details>
 <summary>MA–01 · InventoryKit — open liner notes</summary>
 
-<p align="center">
-<img src="assets/back-inventorykit-en.svg" alt="InventoryKit" width="840" />
-</p>
-
-Reusable Python inventory library with event-based SQLite persistence, dynamic queries, external data adapters and statistical analysis. I contributed to architecture, the query engine and technical integration.
+InventoryKit began as a way to reuse operations that recur in management applications: registering products, receipts, removals and adjustments, querying stock and analyzing movements. Its SQLite persistence preserves an event history, allowing stock to be reconstructed from recorded movements. The library separates its public API, storage, query construction, external data integration and statistics. The demonstration dashboard consumes the same API rather than duplicating business logic. My contribution to the group project focused on architecture, the query engine and component integration. The repository includes examples and automated tests covering contracts, transactions, persistence, filters and analytics.
 
 <details>
 <summary>01 / Problem and architecture</summary>
@@ -85,11 +81,7 @@ Reproducible examples and automated tests covering transactions, filters, persis
 <details>
 <summary>MA–02 · MaccasDSA — open liner notes</summary>
 
-<p align="center">
-<img src="assets/back-maccasdsa-en.svg" alt="MaccasDSA" width="840" />
-</p>
-
-Personal Java 21 project implementing data structures, studying complexity and testing behavior with JUnit.
+MaccasDSA is a personal project for studying programming fundamentals through my own Java implementations. Rather than only using standard library collections, I work with internal representations, operations, invariants and edge cases of abstract data types. The repository organizes implementations and tests and documents data structures and algorithm applicability. Maven and JUnit support building and verifying components. The goal is to improve my judgment when selecting structures and analyzing complexity, not merely accumulate exercises. It is an evolving project with a roadmap distinguishing existing work from future additions.
 
 <details>
 <summary>01 / Problem and architecture</summary>
@@ -118,11 +110,7 @@ JUnit unit tests and incremental work guided by the roadmap.
 <details>
 <summary>MA–03 · Gestión académica — open liner notes</summary>
 
-<p align="center">
-<img src="assets/back-gestion-academica-en.svg" alt="Gestión académica" width="840" />
-</p>
-
-Java console application separating document persistence, business logic and user interaction for student, course and enrollment management.
+This academic project models students, courses and enrollment using a Java console application and MongoDB. Its technical focus is separating user interaction, business operations and document persistence. The design supports domain entities and relationships without coupling every operation to a single class. The repository uses Maven to manage dependencies, and its documentation describes MongoDB connection configuration. It provided an opportunity to apply persistence, code organization and data modeling concepts outside a relational database.
 
 <details>
 <summary>01 / Problem and architecture</summary>
@@ -151,11 +139,7 @@ The README describes configuration and execution; no unverified test coverage is
 <details>
 <summary>MA–04 · Editor de texto — open liner notes</summary>
 
-<p align="center">
-<img src="assets/back-editor-texto-en.svg" alt="Editor de texto" width="840" />
-</p>
-
-Text editor based on abstract data types, with independent editor, text, line and dictionary modules.
+This academic C++ text editor was developed to practice modular design and abstract data types. The problem is divided into specialized editor, text, line and dictionary modules. Each module separates declarations from implementation, and program operations build on these interfaces. The project uses Make to organize compilation and includes input files for exploring its behavior. Its value lies in working with low-level representations and contracts, and understanding how data structures shape an application's design and behavior.
 
 <details>
 <summary>01 / Problem and architecture</summary>
@@ -184,11 +168,7 @@ Make-based build and input files included in the repository.
 <details>
 <summary>MA–05 · Consultas UTEC — open liner notes</summary>
 
-<p align="center">
-<img src="assets/back-consultas-utec-en.svg" alt="Consultas UTEC" width="840" />
-</p>
-
-UTEC project connecting Python, n8n and Gemini to process institutional queries, validate results and escalate cases for human review.
+This integrative project explores institutional inquiry automation using Python, n8n and Gemini. It combines a processing workflow, a document knowledge base and validation so that inquiries that cannot be resolved adequately can be escalated for human review. The code separates processing, HTTP calls, validation and result persistence; the repository also contains the n8n workflow, design documentation and processor tests. Its primary interest is treating the model as a component of a verifiable system rather than relying solely on a generated answer. The project remains in development.
 
 <details>
 <summary>01 / Problem and architecture</summary>
