@@ -288,12 +288,12 @@
       "paper": "#CAD08C",
       "ink": "#303820",
       "motif": "flow",
-      "stack": "Python · n8n · Gemini",
+      "stack": "Python · n8n",
       "url": "https://github.com/MatiasAcunia/ProyectoUTEC",
       "es": {
         "short": "Automatización con revisión humana.",
         "status": "En desarrollo",
-        "detail": "Proyecto integrador de UTEC que conecta Python, n8n y Gemini para procesar consultas institucionales, validar resultados y derivar casos a revisión humana.",
+        "detail": "Proyecto integrador de UTEC que conecta Python y n8n para procesar consultas institucionales, validar resultados y derivar casos a revisión humana.",
         "tracks": [
           "Flujo de automatización",
           "Validación de resultados",
@@ -303,7 +303,7 @@
       "en": {
         "short": "Automation with human review.",
         "status": "In development",
-        "detail": "UTEC project connecting Python, n8n and Gemini to process institutional queries, validate results and escalate cases for human review.",
+        "detail": "UTEC project connecting Python and n8n to process institutional queries, validate results and escalate cases for human review.",
         "tracks": [
           "Automation workflow",
           "Result validation",
@@ -315,13 +315,13 @@
           "problem": "Automatizar consultas institucionales sin ocultar los casos que requieren revisión humana.",
           "design": "Procesador Python, flujo n8n, base documental y validación explícita de resultados.",
           "verify": "Documentación de pruebas y pruebas del procesador.",
-          "full": "Este proyecto integrador explora la automatización de consultas institucionales utilizando Python, n8n y Gemini. La propuesta combina un flujo de procesamiento, una base documental y una etapa de validación, de forma que las consultas que no pueden resolverse adecuadamente se deriven a revisión humana. El código separa el procesamiento, las llamadas HTTP, la validación y la persistencia de resultados; el repositorio también contiene el workflow de n8n, documentación de diseño y pruebas del procesador. El interés principal es tratar el modelo como un componente de un sistema verificable, en lugar de confiar únicamente en una respuesta generada. El proyecto permanece en desarrollo."
+          "full": "Este proyecto integrador explora la automatización de consultas institucionales utilizando Python y n8n. La propuesta combina un flujo de procesamiento, una base documental y una etapa de validación, de forma que las consultas que no pueden resolverse adecuadamente se deriven a revisión humana. El código separa el procesamiento, las llamadas HTTP, la validación y la persistencia de resultados; el repositorio también contiene el workflow de n8n, documentación de diseño y pruebas del procesador. El interés principal es tratar el modelo como un componente de un sistema verificable, en lugar de confiar únicamente en una respuesta generada. El proyecto permanece en desarrollo."
         },
         "en": {
           "problem": "Automate institutional inquiries without hiding cases requiring human review.",
           "design": "Python processor, n8n workflow, knowledge base and explicit result validation.",
           "verify": "Testing documentation and processor tests.",
-          "full": "This integrative project explores institutional inquiry automation using Python, n8n and Gemini. It combines a processing workflow, a document knowledge base and validation so that inquiries that cannot be resolved adequately can be escalated for human review. The code separates processing, HTTP calls, validation and result persistence; the repository also contains the n8n workflow, design documentation and processor tests. Its primary interest is treating the model as a component of a verifiable system rather than relying solely on a generated answer. The project remains in development."
+          "full": "This integrative project explores institutional inquiry automation using Python and n8n. It combines a processing workflow, a document knowledge base and validation so that inquiries that cannot be resolved adequately can be escalated for human review. The code separates processing, HTTP calls, validation and result persistence; the repository also contains the n8n workflow, design documentation and processor tests. Its primary interest is treating the model as a component of a verifiable system rather than relying solely on a generated answer. The project remains in development."
         },
         "links": [
           {
