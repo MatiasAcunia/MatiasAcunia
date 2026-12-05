@@ -1,15 +1,10 @@
 <p align="center">
-<img src="assets/opening-en.gif" alt="Matías Acuña — Software Discography" width="840" />
+<img src="assets/edition-refined/header-en.svg" alt="Matías Acuña — Software Discography" width="840" />
 </p>
 
 [Versión en español](README.md)
 
-<table><tr>
-<td width="55%" align="left" valign="middle"><img src="assets/turntable.svg" alt="Turntable" width="440" /></td>
-<td width="45%" align="center" valign="middle"><strong>Listen while exploring my profile</strong><br><video src="https://github.com/user-attachments/assets/0d6d0ee3-fbbe-452c-8763-b555277c2903" title="Listen while exploring my profile" controls autoplay playsinline width="300" height="72" preload="auto"></video></td>
-</tr></table>
-
-# Matías Acuña
+<h2><img src="assets/edition-refined/section-note-en.svg" alt="Editorial note" width="840" /></h2>
 
 **Computer Technology student · Backend development**
 
@@ -22,58 +17,50 @@ I learn by building projects: starting with a concrete problem, designing a smal
 ## Discography
 
 <p align="center">
-<a href="https://github.com/MatiasAcunia/inventory-kit" title="Reusable library for recording stock movements, reconstructing inventory and analyzing data. It combines event-based SQLite persistence, dynamic queries and data adapters. Its dashboard uses the public API. My contribution to the group project focused on architecture, the query engine and component integration."><img src="assets/sleeve-v2-inventorykit-en.svg" alt="InventoryKit" width="840" title="Reusable library for recording stock movements, reconstructing inventory and analyzing data. It combines event-based SQLite persistence, dynamic queries and data adapters. Its dashboard uses the public API. My contribution to the group project focused on architecture, the query engine and component integration." /></a>
+<a href="https://github.com/MatiasAcunia/inventory-kit" title="Reusable library for recording stock movements, reconstructing inventory and analyzing data. It combines event-based SQLite persistence, dynamic queries and data adapters. Its dashboard uses the public API. My contribution to the group project focused on architecture, the query engine and component integration."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/edition-refined/inventorykit-en-static.webp" /><img src="assets/edition-refined/inventorykit-en.webp" alt="InventoryKit" width="840" title="Reusable library for recording stock movements, reconstructing inventory and analyzing data. It combines event-based SQLite persistence, dynamic queries and data adapters. Its dashboard uses the public API. My contribution to the group project focused on architecture, the query engine and component integration." /></picture></a>
 </p>
+
+**InventoryKit** — Reusable inventory library: stock movements, dynamic queries and analytics.
 
 <p align="center">
-<a href="https://github.com/MatiasAcunia/MaccasDSA" title="My own Java data structure implementations to understand representations, operations, invariants and complexity. The project combines abstract data type specifications, JUnit tests and an incremental roadmap. Its goal is to improve my judgment when choosing structures beyond the standard library."><img src="assets/sleeve-v2-maccasdsa-en.svg" alt="MaccasDSA" width="400" title="My own Java data structure implementations to understand representations, operations, invariants and complexity. The project combines abstract data type specifications, JUnit tests and an incremental roadmap. Its goal is to improve my judgment when choosing structures beyond the standard library." /></a>
-<a href="https://github.com/MatiasAcunia/ProjectoMongoDB" title="Java console application for students, courses and enrollment using MongoDB. It separates document persistence, business services and user interaction. The project explores data modeling and modular application design outside a relational database."><img src="assets/sleeve-v2-gestion-academica-en.svg" alt="Gestión académica" width="400" title="Java console application for students, courses and enrollment using MongoDB. It separates document persistence, business services and user interaction. The project explores data modeling and modular application design outside a relational database." /></a>
+<a href="https://github.com/MatiasAcunia/MaccasDSA" title="My own Java data structure implementations to understand representations, operations, invariants and complexity. The project combines abstract data type specifications, JUnit tests and an incremental roadmap. Its goal is to improve my judgment when choosing structures beyond the standard library."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/edition-refined/maccasdsa-en-static.webp" /><img src="assets/edition-refined/maccasdsa-en.webp" alt="MaccasDSA" width="400" title="My own Java data structure implementations to understand representations, operations, invariants and complexity. The project combines abstract data type specifications, JUnit tests and an incremental roadmap. Its goal is to improve my judgment when choosing structures beyond the standard library." /></picture></a>
+<a href="https://github.com/MatiasAcunia/ProjectoMongoDB" title="Java console application for students, courses and enrollment using MongoDB. It separates document persistence, business services and user interaction. The project explores data modeling and modular application design outside a relational database."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/edition-refined/gestion-academica-en-static.webp" /><img src="assets/edition-refined/gestion-academica-en.webp" alt="Gestión académica" width="400" title="Java console application for students, courses and enrollment using MongoDB. It separates document persistence, business services and user interaction. The project explores data modeling and modular application design outside a relational database." /></picture></a>
 </p>
+
+**MaccasDSA** — Java data structures, specifications and tests.  
+**Gestión académica** — Student, course and enrollment management with MongoDB.
 
 <p align="center">
-<a href="https://github.com/MatiasAcunia/proyectoEDA" title="C++ text editor using abstract data types to separate the editor, text, lines and dictionary. Its interfaces build operations from independent modules. The project explores low-level design and uses Make to organize compilation."><img src="assets/sleeve-v2-editor-texto-en.svg" alt="Editor de texto" width="400" title="C++ text editor using abstract data types to separate the editor, text, lines and dictionary. Its interfaces build operations from independent modules. The project explores low-level design and uses Make to organize compilation." /></a>
-<a href="https://github.com/MatiasAcunia/ProyectoUTEC" title="Integrative project automating institutional inquiries with Python and n8n. It combines a document knowledge base, processing and result validation, escalating cases to human review when needed. The repository includes the workflow, design documentation and processor tests."><img src="assets/sleeve-v2-consultas-utec-en.svg" alt="Consultas UTEC" width="400" title="Integrative project automating institutional inquiries with Python and n8n. It combines a document knowledge base, processing and result validation, escalating cases to human review when needed. The repository includes the workflow, design documentation and processor tests." /></a>
+<a href="https://github.com/MatiasAcunia/proyectoEDA" title="C++ text editor using abstract data types to separate the editor, text, lines and dictionary. Its interfaces build operations from independent modules. The project explores low-level design and uses Make to organize compilation."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/edition-refined/editor-texto-en-static.webp" /><img src="assets/edition-refined/editor-texto-en.webp" alt="Editor de texto" width="400" title="C++ text editor using abstract data types to separate the editor, text, lines and dictionary. Its interfaces build operations from independent modules. The project explores low-level design and uses Make to organize compilation." /></picture></a>
+<a href="https://github.com/MatiasAcunia/ProyectoUTEC" title="Integrative project automating institutional inquiries with Python and n8n. It combines a document knowledge base, processing and result validation, escalating cases to human review when needed. The repository includes the workflow, design documentation and processor tests."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/edition-refined/consultas-utec-en-static.webp" /><img src="assets/edition-refined/consultas-utec-en.webp" alt="Consultas UTEC" width="400" title="Integrative project automating institutional inquiries with Python and n8n. It combines a document knowledge base, processing and result validation, escalating cases to human review when needed. The repository includes the workflow, design documentation and processor tests." /></picture></a>
 </p>
 
-## Technologies and tools
+**Editor de texto** — Modular C++ text editor with abstract data types.  
+**Consultas UTEC** — Institutional query automation with Python and n8n.
 
-| Category | Technologies |
-|---|---|
-| Languages | Java · Python · C++ · SQL |
-| Persistence | SQLite · MongoDB |
-| Data and applications | Pandas · Requests · Streamlit |
-| Tools and testing | Git · GitHub · Maven · JUnit · unittest · Make |
-| AI and automation | n8n |
+<h2><img src="assets/edition-refined/section-technology-en.svg" alt="Technical notes" width="840" /></h2>
 
-## Current focus and availability
+**Languages** — Java · Python · C++ · SQL  
+**Persistence** — SQLite · MongoDB  
+**Data and applications** — Pandas · Requests · Streamlit  
+**Tools and testing** — Git · GitHub · Maven · JUnit · unittest · Make  
+**AI and automation** — n8n
+
+## Current focus
 
 I am developing my Java, Python, data structures and software design skills. My goal is to enter the software industry through a junior backend role or internship in Montevideo, ideally compatible with my studies. I want to contribute to real projects, learn from a team and build solutions I can test, maintain and improve.
 
-## Upcoming projects
+<h2><img src="assets/edition-refined/section-upcoming-en.svg" alt="Forthcoming editions" width="840" /></h2>
 
-Learning goals and ideas, not completed releases.
-
-<details>
-<summary>Backend and REST APIs</summary>
-
+**Backend and REST APIs**  
 Build applications with Java, Spring Boot, PostgreSQL and Docker, with persistence, tests and integration.
 
-</details>
-
-<details>
-<summary>Sports data</summary>
-
+**Sports data**  
 Explore a football analytics library with Python and analytical SQL.
 
-</details>
-
-<details>
-<summary>Applied AI</summary>
-
+**Applied AI**  
 Build data analysis and computer vision projects with verifiable tools and models as system components.
 
-</details>
-
-## Contact
+<h2><img src="assets/edition-refined/section-contact-en.svg" alt="Credits and contact" width="840" /></h2>
 
 [GitHub](https://github.com/MatiasAcunia) · [LinkedIn](https://www.linkedin.com/in/mat%C3%ADas-acu%C3%B1a-324763435/) · [matiasacu0408@gmail.com](mailto:matiasacu0408@gmail.com)

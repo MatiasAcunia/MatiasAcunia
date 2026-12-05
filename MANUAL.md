@@ -11,7 +11,7 @@
 
 - Las pistas sin `file` se sintetizan con los parámetros `bpm`, `root` y `mode`. Las tres pistas iniciales son demos instrumentales originales, no canciones de Suno.
 - El workflow de regeneración se ejecuta al cambiar el catálogo o generador, o manualmente desde Actions. Si las políticas de la cuenta bloquean su permiso de escritura, ejecutá el generador localmente y subí los cambios.
-- No edites a mano los README, las ilustraciones ni las páginas generadas.
+- Los README de perfil (ES/EN) son ahora superficies editoriales mantenidas directamente. Los recursos de la colección están en `assets/edition-refined/`. El generador sigue manteniendo la landing y sus ilustraciones originales; no sobrescribe los README salvo que se invoque explícitamente con `--legacy-readme`.
 
 ## Reproducción interactiva
 
