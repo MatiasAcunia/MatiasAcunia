@@ -1,6 +1,8 @@
 <p align="center">
-<img src="assets/header-en.svg" alt="Matías Acuña" width="840" />
+<a href="https://matiasacunia.github.io/en.html"><img src="assets/header-en.svg" alt="Matías Acuña" width="840" /></a>
 </p>
+
+[Enter Software Discography](https://matiasacunia.github.io/en.html)
 
 [Versión en español](README.md)
 
@@ -8,21 +10,23 @@
 
 **Computer Technology student · Backend development**
 
-I am interested in how systems work internally: data structures, persistence, interface design and integration. I learn by building real projects and improving them incrementally.
+Fourth-semester Computer Technology student focused on backend development. I am interested in how systems work internally, from data structures to persistence, interface design and component integration.
+
+I learn by building projects: starting with a concrete problem, designing a small solution, implementing it and improving it through testing and iteration. I care about both code and the decisions that make it maintainable.
 
 [GitHub](https://github.com/MatiasAcunia) · [LinkedIn](https://www.linkedin.com/in/mat%C3%ADas-acu%C3%B1a-324763435/) · [matiasacu0408@gmail.com](mailto:matiasacu0408@gmail.com)
 
 ## Soundtrack
 
 <p align="center">
-<img src="assets/turntable.svg" alt="Soundtrack" width="300" />
+<a href="https://matiasacunia.github.io/en.html"><img src="assets/turntable.svg" alt="Soundtrack" width="300" /></a>
 </p>
 
-1. [After Hours — Ambient jazz](https://raw.githubusercontent.com/MatiasAcunia/MatiasAcunia/main/audio/after-hours.wav)
-2. [Soft Circuit — Lo-fi instrumental](https://raw.githubusercontent.com/MatiasAcunia/MatiasAcunia/main/audio/soft-circuit.wav)
-3. [Blue Print — Minimal ambient](https://raw.githubusercontent.com/MatiasAcunia/MatiasAcunia/main/audio/blue-print.wav)
+[Open player](https://matiasacunia.github.io/en.html)
 
-Original instrumental demos. README autoplay is unavailable; links open audio files.
+1. [After Hours — Ambient jazz](https://matiasacunia.github.io/en.html?track=after-hours)
+2. [Soft Circuit — Lo-fi instrumental](https://matiasacunia.github.io/en.html?track=soft-circuit)
+3. [Blue Print — Minimal ambient](https://matiasacunia.github.io/en.html?track=blue-print)
 
 ## Discography
 
@@ -141,5 +145,3 @@ I am developing my Java, Python and software design skills. My next stage focuse
 ## Contact
 
 [GitHub](https://github.com/MatiasAcunia) · [LinkedIn](https://www.linkedin.com/in/mat%C3%ADas-acu%C3%B1a-324763435/) · [matiasacu0408@gmail.com](mailto:matiasacu0408@gmail.com)
-
-<p align="center"><sub>END OF SIDE A / TO BE CONTINUED</sub></p>
