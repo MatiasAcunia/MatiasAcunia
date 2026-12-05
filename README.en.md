@@ -6,7 +6,7 @@
 
 <table><tr>
 <td width="55%" align="left" valign="middle"><img src="assets/turntable.svg" alt="Turntable" width="440" /></td>
-<td width="45%" align="center" valign="middle"><video src="https://github.com/user-attachments/assets/0d6d0ee3-fbbe-452c-8763-b555277c2903" controls width="300" height="72" preload="metadata"></video></td>
+<td width="45%" align="center" valign="middle"><strong>Listen while exploring my profile</strong><br><video src="https://github.com/user-attachments/assets/0d6d0ee3-fbbe-452c-8763-b555277c2903" title="Listen while exploring my profile" controls autoplay playsinline width="300" height="72" preload="auto"></video></td>
 </tr></table>
 
 # Matías Acuña
