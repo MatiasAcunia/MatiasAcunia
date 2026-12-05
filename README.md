@@ -4,11 +4,10 @@
 
 [English version](README.en.md)
 
-<p align="left">
-<img src="assets/turntable.svg" alt="Tocadiscos" width="240" />
-</p>
-
-https://github.com/user-attachments/assets/0d6d0ee3-fbbe-452c-8763-b555277c2903
+<table><tr>
+<td width="55%" align="left" valign="middle"><img src="assets/turntable.svg" alt="Tocadiscos" width="440" /></td>
+<td width="45%" align="center" valign="middle"><video src="https://github.com/user-attachments/assets/0d6d0ee3-fbbe-452c-8763-b555277c2903" controls width="300" height="72" preload="metadata"></video></td>
+</tr></table>
 
 # Matías Acuña
 
