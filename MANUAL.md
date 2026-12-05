@@ -19,10 +19,12 @@ El README de GitHub no ejecuta JavaScript ni audio automático. La página inter
 
 ## Ejecución local
 
-Requiere Node.js 20 o superior. No necesita npm ni dependencias externas.
+Requiere Node.js 20 o superior. No necesita npm. Para regenerar la apertura GIF localmente, instalá Python 3.12 y las dependencias de animación.
 
 ```bash
 node "build.mjs"
+python -m pip install Pillow==11.3.0 CairoSVG==2.8.2
+python "animate.py"
 ```
 
 Abrí `index.html` en tu navegador. Se intenta autoplay, pero si el navegador lo bloquea se usa el botón Reproducir. El enlace de LinkedIn heredado todavía necesita confirmación.
