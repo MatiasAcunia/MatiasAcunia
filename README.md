@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/0d6d0ee3-fbbe-452c-8763-b555277c2903
+
 <p align="center">
 <img src="assets/opening.gif" alt="Matías Acuña — Software Discography" width="840" />
 </p>
