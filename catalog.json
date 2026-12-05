@@ -1,0 +1,202 @@
+{
+  "name": "Matías Acuña",
+  "email": "matiasacu0408@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/mat%C3%ADas-acu%C3%B1a-324763435/",
+  "github": "https://github.com/MatiasAcunia",
+  "featured": "inventorykit",
+  "projects": [
+    {
+      "id": "inventorykit",
+      "title": "InventoryKit",
+      "cover": [
+        "Inventory",
+        "Kit"
+      ],
+      "paper": "#C66A40",
+      "ink": "#211E19",
+      "motif": "boxes",
+      "stack": "Python · SQLite · Pandas",
+      "url": "https://github.com/MatiasAcunia/inventory-kit",
+      "es": {
+        "short": "Gestión de stock y análisis de datos.",
+        "status": "Proyecto académico",
+        "detail": "Biblioteca reutilizable de Python para gestionar inventarios. Persistencia SQLite basada en eventos, consultas dinámicas, fuentes externas y análisis estadístico. Mi aporte se centró en la arquitectura, el motor de consultas y la integración técnica del equipo.",
+        "tracks": [
+          "Motor de consultas",
+          "Historial de existencias",
+          "Adaptadores de datos",
+          "Estadísticas y dashboard"
+        ]
+      },
+      "en": {
+        "short": "Inventory management and analytics.",
+        "status": "Academic project",
+        "detail": "Reusable Python inventory library with event-based SQLite persistence, dynamic queries, external data adapters and statistical analysis. I contributed to architecture, the query engine and technical integration.",
+        "tracks": [
+          "Query engine",
+          "Stock history",
+          "Data adapters",
+          "Statistics and dashboard"
+        ]
+      }
+    },
+    {
+      "id": "maccasdsa",
+      "title": "MaccasDSA",
+      "cover": [
+        "Maccas",
+        "DSA"
+      ],
+      "paper": "#344D74",
+      "ink": "#F0EBDD",
+      "motif": "nodes",
+      "stack": "Java · Maven · JUnit",
+      "url": "https://github.com/MatiasAcunia/MaccasDSA",
+      "es": {
+        "short": "Estructuras de datos desde cero.",
+        "status": "En desarrollo",
+        "detail": "Proyecto personal en Java 21 para implementar estructuras de datos, estudiar complejidad y verificar comportamiento con JUnit.",
+        "tracks": [
+          "Estructuras de datos",
+          "Complejidad",
+          "Pruebas automatizadas"
+        ]
+      },
+      "en": {
+        "short": "Data structures from scratch.",
+        "status": "In development",
+        "detail": "Personal Java 21 project implementing data structures, studying complexity and testing behavior with JUnit.",
+        "tracks": [
+          "Data structures",
+          "Complexity",
+          "Automated tests"
+        ]
+      }
+    },
+    {
+      "id": "gestion-academica",
+      "title": "Gestión académica",
+      "cover": [
+        "Gestión",
+        "académica"
+      ],
+      "paper": "#345D4B",
+      "ink": "#E6E5CA",
+      "motif": "database",
+      "stack": "Java · MongoDB · Maven",
+      "url": "https://github.com/MatiasAcunia/ProjectoMongoDB",
+      "es": {
+        "short": "Estudiantes, cursos e inscripciones.",
+        "status": "Proyecto académico",
+        "detail": "Aplicación de consola que separa persistencia documental, lógica de negocio e interfaz de usuario para gestionar estudiantes, cursos e inscripciones.",
+        "tracks": [
+          "Persistencia documental",
+          "Repositorios",
+          "Servicios de negocio"
+        ]
+      },
+      "en": {
+        "short": "Students, courses and enrollment.",
+        "status": "Academic project",
+        "detail": "Java console application separating document persistence, business logic and user interaction for student, course and enrollment management.",
+        "tracks": [
+          "Document persistence",
+          "Repositories",
+          "Business services"
+        ]
+      }
+    },
+    {
+      "id": "editor-texto",
+      "title": "Editor de texto",
+      "cover": [
+        "Editor",
+        "de texto"
+      ],
+      "paper": "#B0A0C2",
+      "ink": "#2A2432",
+      "motif": "text",
+      "stack": "C++ · Make",
+      "url": "https://github.com/MatiasAcunia/proyectoEDA",
+      "es": {
+        "short": "Editor modular en C++.",
+        "status": "Proyecto académico",
+        "detail": "Editor de texto basado en tipos abstractos de datos, con módulos independientes para editor, texto, líneas y diccionario.",
+        "tracks": [
+          "Tipos abstractos",
+          "Diseño modular",
+          "Compilación con Make"
+        ]
+      },
+      "en": {
+        "short": "Modular C++ text editor.",
+        "status": "Academic project",
+        "detail": "Text editor based on abstract data types, with independent editor, text, line and dictionary modules.",
+        "tracks": [
+          "Abstract data types",
+          "Modular design",
+          "Make build"
+        ]
+      }
+    },
+    {
+      "id": "consultas-utec",
+      "title": "Consultas UTEC",
+      "cover": [
+        "Consultas",
+        "UTEC"
+      ],
+      "paper": "#CAD08C",
+      "ink": "#303820",
+      "motif": "flow",
+      "stack": "Python · n8n · Gemini",
+      "url": "https://github.com/MatiasAcunia/ProyectoUTEC",
+      "es": {
+        "short": "Automatización con revisión humana.",
+        "status": "En desarrollo",
+        "detail": "Proyecto integrador de UTEC que conecta Python, n8n y Gemini para procesar consultas institucionales, validar resultados y derivar casos a revisión humana.",
+        "tracks": [
+          "Flujo de automatización",
+          "Validación de resultados",
+          "Revisión humana"
+        ]
+      },
+      "en": {
+        "short": "Automation with human review.",
+        "status": "In development",
+        "detail": "UTEC project connecting Python, n8n and Gemini to process institutional queries, validate results and escalate cases for human review.",
+        "tracks": [
+          "Automation workflow",
+          "Result validation",
+          "Human review"
+        ]
+      }
+    }
+  ],
+  "playlist": [
+    {
+      "id": "after-hours",
+      "title": "After Hours",
+      "style": "Ambient jazz",
+      "bpm": 78,
+      "root": 48,
+      "mode": 0
+    },
+    {
+      "id": "soft-circuit",
+      "title": "Soft Circuit",
+      "style": "Lo-fi instrumental",
+      "bpm": 88,
+      "root": 45,
+      "mode": 1
+    },
+    {
+      "id": "blue-print",
+      "title": "Blue Print",
+      "style": "Minimal ambient",
+      "bpm": 66,
+      "root": 50,
+      "mode": 2
+    }
+  ]
+}

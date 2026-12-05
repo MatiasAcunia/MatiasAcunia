@@ -1,0 +1,3 @@
+# Mantenimiento
+
+`catalog.json` es la fuente de datos. Editá proyectos y playlist ahí; cada proyecto tiene contenido `es` y `en`, colores y un motivo (`boxes`, `nodes`, `database`, `text`, `flow`). `node build.mjs` regenera README, ilustraciones, páginas y tres pistas originales de prueba sin dependencias externas. Requiere Node.js 20 o superior. No edites manualmente los archivos generados. Para escuchar en navegador, abrí `index.html` desde el checkout o activá GitHub Pages desde Settings → Pages (rama main, raíz). El README no admite autoplay. En la página web se intenta reproducción automática y hay controles manuales. El enlace de LinkedIn heredado aún debe confirmarse. Las pistas sintetizadas son demos originales, no canciones de Suno.
