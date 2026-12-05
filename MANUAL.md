@@ -28,3 +28,7 @@ python "animate.py"
 ```
 
 Abrí `index.html` en tu navegador. Se intenta autoplay, pero si el navegador lo bloquea se usa el botón Reproducir. El enlace de LinkedIn heredado todavía necesita confirmación.
+
+## Banda sonora integrada en GitHub
+
+El campo `soundtrackAttachment` de `catalog.json` acepta la URL de un video adjuntado mediante el editor de GitHub (https://github.com/user-attachments/assets/...). Subí únicamente una composición propia o autorizada. Con esa URL se genera un reproductor nativo mediante una URL aislada en Markdown. Sin URL, la banda sonora se mantiene desplegable y sus enlaces son opcionales. El reproductor nativo requiere interacción del visitante; no se promete autoplay. Los detalles técnicos de cada proyecto se mantienen en `liner`, y los objetivos futuros en `future`. No añadir repositorios privados ni nombres privados a estos campos públicos.

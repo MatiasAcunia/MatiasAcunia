@@ -38,6 +38,40 @@
           "Data adapters",
           "Statistics and dashboard"
         ]
+      },
+      "liner": {
+        "es": {
+          "problem": "Evitar reimplementar la lógica de stock y consultas en cada aplicación.",
+          "design": "Una biblioteca con API pública, persistencia basada en movimientos y adaptadores de datos. El dashboard demuestra cómo consumirla.",
+          "verify": "Ejemplos reproducibles y pruebas automatizadas de transacciones, filtros, persistencia y estadísticas."
+        },
+        "en": {
+          "problem": "Avoid reimplementing stock and query logic in every application.",
+          "design": "A library with a public API, event-based persistence and data adapters. The dashboard demonstrates its use.",
+          "verify": "Reproducible examples and automated tests covering transactions, filters, persistence and statistics."
+        },
+        "links": [
+          {
+            "label": "API / API",
+            "path": "inventorykit/__init__.py",
+            "type": "blob"
+          },
+          {
+            "label": "Motor de consultas / Query engine",
+            "path": "inventorykit/query.py",
+            "type": "blob"
+          },
+          {
+            "label": "Pruebas / Tests",
+            "path": "tests",
+            "type": "tree"
+          },
+          {
+            "label": "Demostración / Demo",
+            "path": "dashboard/app.py",
+            "type": "blob"
+          }
+        ]
       }
     },
     {
@@ -70,6 +104,40 @@
           "Data structures",
           "Complexity",
           "Automated tests"
+        ]
+      },
+      "liner": {
+        "es": {
+          "problem": "Comprender las estructuras de datos a partir de su implementación, no solo de su API.",
+          "design": "Java, especificaciones de tipos abstractos y organización por estructuras.",
+          "verify": "Pruebas unitarias con JUnit y evolución incremental según la hoja de ruta."
+        },
+        "en": {
+          "problem": "Understand data structures through their implementation, not only their API.",
+          "design": "Java implementations organized around abstract data type specifications.",
+          "verify": "JUnit unit tests and incremental work guided by the roadmap."
+        },
+        "links": [
+          {
+            "label": "Implementación / Implementation",
+            "path": "src/main",
+            "type": "tree"
+          },
+          {
+            "label": "Pruebas / Tests",
+            "path": "src/test",
+            "type": "tree"
+          },
+          {
+            "label": "Hoja de ruta / Roadmap",
+            "path": "docs/ROADMAP.md",
+            "type": "blob"
+          },
+          {
+            "label": "Especificaciones / Specifications",
+            "path": "docs/tads",
+            "type": "tree"
+          }
         ]
       }
     },
@@ -104,6 +172,35 @@
           "Repositories",
           "Business services"
         ]
+      },
+      "liner": {
+        "es": {
+          "problem": "Gestionar estudiantes, cursos e inscripciones sobre una base documental.",
+          "design": "Separación entre acceso a MongoDB, servicios de negocio e interfaz de consola.",
+          "verify": "El README explica la configuración y la ejecución. No se atribuye cobertura de pruebas no comprobada."
+        },
+        "en": {
+          "problem": "Manage students, courses and enrollment with a document database.",
+          "design": "Separate MongoDB access, business services and the console interface.",
+          "verify": "The README describes configuration and execution; no unverified test coverage is claimed."
+        },
+        "links": [
+          {
+            "label": "Código / Source",
+            "path": "src/main",
+            "type": "tree"
+          },
+          {
+            "label": "Dependencias / Dependencies",
+            "path": "pom.xml",
+            "type": "blob"
+          },
+          {
+            "label": "Documentación / Documentation",
+            "path": "README.md",
+            "type": "blob"
+          }
+        ]
       }
     },
     {
@@ -136,6 +233,40 @@
           "Abstract data types",
           "Modular design",
           "Make build"
+        ]
+      },
+      "liner": {
+        "es": {
+          "problem": "Modelar las operaciones de un editor mediante tipos abstractos de datos.",
+          "design": "Módulos de texto, línea, diccionario y editor con interfaces separadas.",
+          "verify": "Compilación con Make y archivos de entrada incluidos en el repositorio."
+        },
+        "en": {
+          "problem": "Model text editor operations using abstract data types.",
+          "design": "Text, line, dictionary and editor modules with separate interfaces.",
+          "verify": "Make-based build and input files included in the repository."
+        },
+        "links": [
+          {
+            "label": "Editor / Editor",
+            "path": "editor.cpp",
+            "type": "blob"
+          },
+          {
+            "label": "Texto / Text",
+            "path": "texto.cpp",
+            "type": "blob"
+          },
+          {
+            "label": "Construcción / Build",
+            "path": "makefile",
+            "type": "blob"
+          },
+          {
+            "label": "Entrada / Input",
+            "path": "entrada",
+            "type": "blob"
+          }
         ]
       }
     },
@@ -170,6 +301,40 @@
           "Result validation",
           "Human review"
         ]
+      },
+      "liner": {
+        "es": {
+          "problem": "Automatizar consultas institucionales sin ocultar los casos que requieren revisión humana.",
+          "design": "Procesador Python, flujo n8n, base documental y validación explícita de resultados.",
+          "verify": "Documentación de pruebas y pruebas del procesador."
+        },
+        "en": {
+          "problem": "Automate institutional inquiries without hiding cases requiring human review.",
+          "design": "Python processor, n8n workflow, knowledge base and explicit result validation.",
+          "verify": "Testing documentation and processor tests."
+        },
+        "links": [
+          {
+            "label": "Diseño / Design",
+            "path": "docs/diseno.md",
+            "type": "blob"
+          },
+          {
+            "label": "Procesador / Processor",
+            "path": "processor.py",
+            "type": "blob"
+          },
+          {
+            "label": "Workflow / Workflow",
+            "path": "n8n/workflow-consultas.json",
+            "type": "blob"
+          },
+          {
+            "label": "Pruebas / Tests",
+            "path": "tests",
+            "type": "tree"
+          }
+        ]
       }
     }
   ],
@@ -198,5 +363,36 @@
       "root": 50,
       "mode": 2
     }
-  ]
+  ],
+  "future": {
+    "es": [
+      {
+        "title": "Backend y APIs REST",
+        "text": "Construir aplicaciones propias con Java, Spring Boot, PostgreSQL y Docker, con persistencia, pruebas e integración."
+      },
+      {
+        "title": "Datos deportivos",
+        "text": "Explorar una biblioteca de análisis de datos futbolísticos con Python y SQL analítico."
+      },
+      {
+        "title": "IA aplicada",
+        "text": "Desarrollar proyectos de análisis de datos y visión artificial, con herramientas verificables y modelos como componentes del sistema."
+      }
+    ],
+    "en": [
+      {
+        "title": "Backend and REST APIs",
+        "text": "Build applications with Java, Spring Boot, PostgreSQL and Docker, with persistence, tests and integration."
+      },
+      {
+        "title": "Sports data",
+        "text": "Explore a football analytics library with Python and analytical SQL."
+      },
+      {
+        "title": "Applied AI",
+        "text": "Build data analysis and computer vision projects with verifiable tools and models as system components."
+      }
+    ]
+  },
+  "soundtrackAttachment": null
 }
