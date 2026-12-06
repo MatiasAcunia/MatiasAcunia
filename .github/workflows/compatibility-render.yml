@@ -1,0 +1,64 @@
+name: Build compatibility stills (temporary branch)
+on:
+  push:
+    branches: [compatibility-render-e6acf30]
+    paths: ['.github/workflows/compatibility-render.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0 CairoSVG==2.8.2
+      - name: Export exact static compositions and validate
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          import re, json, hashlib, cairosvg
+          a=Path('assets/edition-transparent')
+          b=Path('assets/edition-refined')
+          out=Path('assets/edition-compatibility')
+          out.mkdir(exist_ok=True)
+          report={}
+          for p in sorted(a.glob('*.webp')):
+              if p.stem.endswith('-static'): continue
+              with Image.open(p) as im:
+                  assert im.n_frames==65, (p,im.n_frames)
+                  assert im.mode=='RGBA'
+                  first=im.convert('RGBA')
+                  assert first.getpixel((0,0))[3]==0
+                  target=out/(p.stem+'.png')
+                  first.save(target,optimize=True)
+                  with Image.open(target) as v:
+                      assert v.size==first.size and v.tobytes()==first.tobytes()
+                  report[p.name]={'frames':im.n_frames,'size':list(im.size),'animated_bytes':p.stat().st_size,'png_bytes':target.stat().st_size,'source_sha256':hashlib.sha256(p.read_bytes()).hexdigest()}
+          assert len(report)==10
+          for p in sorted(b.glob('header*transparent*.svg')):
+              s=p.read_text()
+              start=s.index('<g class="still-head"')
+              end=s.rindex('</svg>')
+              root=s[:s.index('<style>')]
+              still=re.sub(r'^<g class="still-head"[^>]*>', '<g>', s[start:end], count=1)
+              # Retain the exact static composition and its vector typography.
+              assert '<animate' not in still
+              cairosvg.svg2png(bytestring=(root+still+'</svg>').encode(),write_to=str(out/(p.stem+'.png')))
+          assert len(list(out.glob('header*.png')))==4
+          for p in sorted(b.glob('section-*.svg')):
+              cairosvg.svg2png(url=str(p),write_to=str(out/(p.stem+'.png')))
+          assert len(list(out.glob('section-*.png')))==8
+          (out/'manifest.json').write_text(json.dumps(report,indent=2)+'\n')
+          print(json.dumps(report,indent=2))
+          PY
+      - name: Commit generated files on temporary branch only
+        run: |
+          git add assets/edition-compatibility
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Render compatibility PNGs from approved discography"
+          git push origin HEAD:compatibility-render-e6acf30
