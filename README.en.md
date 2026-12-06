@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/edition-refined/header-en.svg" alt="Matías Acuña — Software Discography" width="840" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/edition-refined/header-en-transparent-dark.svg" /><img src="assets/edition-refined/header-en-transparent-light.svg" alt="Matías Acuña — Software Discography" width="840" /></picture>
 </p>
 
 [Versión en español](README.md)
