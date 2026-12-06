@@ -1,0 +1,102 @@
+{
+  "consultas-utec-en.webp": {
+    "frames": 65,
+    "size": [
+      600,
+      374
+    ],
+    "animated_bytes": 1388750,
+    "png_bytes": 253184,
+    "source_sha256": "3a3565f9a988fb49a0660d36e594400907a9c000ecb937f8f49da511bbb66a99"
+  },
+  "consultas-utec.webp": {
+    "frames": 65,
+    "size": [
+      600,
+      374
+    ],
+    "animated_bytes": 1400738,
+    "png_bytes": 253184,
+    "source_sha256": "a5fc3aed8f91a80af84dc70e7500e8f3d490cbbf3db1234b5478e6337e86fc21"
+  },
+  "editor-texto-en.webp": {
+    "frames": 65,
+    "size": [
+      600,
+      374
+    ],
+    "animated_bytes": 1309194,
+    "png_bytes": 254078,
+    "source_sha256": "bf99d8a903cfa2b1930a4c1d7ac3d1257bf96f1b0738de8ade92ce58a98abe2a"
+  },
+  "editor-texto.webp": {
+    "frames": 65,
+    "size": [
+      600,
+      374
+    ],
+    "animated_bytes": 1321552,
+    "png_bytes": 254078,
+    "source_sha256": "1d4b7b989aacdd8942bf69477e7190a3ee9a38731e19e38010e9f46d8ee2024c"
+  },
+  "gestion-academica-en.webp": {
+    "frames": 65,
+    "size": [
+      600,
+      374
+    ],
+    "animated_bytes": 1546532,
+    "png_bytes": 245724,
+    "source_sha256": "95fd0b1629216ef4f67fbe72583d57e86792f5a1e59613a839a4374082c92add"
+  },
+  "gestion-academica.webp": {
+    "frames": 65,
+    "size": [
+      600,
+      374
+    ],
+    "animated_bytes": 1546536,
+    "png_bytes": 245724,
+    "source_sha256": "708e5701f3031dff43f75528be8884031bb44570463efee32371f827206d38f2"
+  },
+  "inventorykit-en.webp": {
+    "frames": 65,
+    "size": [
+      600,
+      374
+    ],
+    "animated_bytes": 1746658,
+    "png_bytes": 317661,
+    "source_sha256": "566d15dfed42c25da8d6ebefc5bba1a375002271b7efeb856a7f91aaa1d8313c"
+  },
+  "inventorykit.webp": {
+    "frames": 65,
+    "size": [
+      600,
+      374
+    ],
+    "animated_bytes": 1755246,
+    "png_bytes": 317661,
+    "source_sha256": "d83392dad9701e734d3d3b2e969d29a8be60a39184910aa1e92327166c718fb0"
+  },
+  "maccasdsa-en.webp": {
+    "frames": 65,
+    "size": [
+      600,
+      374
+    ],
+    "animated_bytes": 1853542,
+    "png_bytes": 297646,
+    "source_sha256": "dce7b6e6fce6cca61e61e37cc69ee06c75087206706b4371e4a3b5d3edd179fe"
+  },
+  "maccasdsa.webp": {
+    "frames": 65,
+    "size": [
+      600,
+      374
+    ],
+    "animated_bytes": 1864070,
+    "png_bytes": 297646,
+    "source_sha256": "848db51fec6982f808aa00e1801ea71b24f388a9dc811a9ea529dc7091e13466"
+  }
+}
