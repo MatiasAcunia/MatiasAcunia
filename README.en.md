@@ -18,30 +18,23 @@ I learn by building projects: starting with a concrete problem, designing a smal
 
 <p align="center">
 <a href="https://github.com/MatiasAcunia/inventory-kit" title="Reusable library for recording stock movements, reconstructing inventory and analyzing data. It combines event-based SQLite persistence, dynamic queries and data adapters. Its dashboard uses the public API. My contribution to the group project focused on architecture, the query engine and component integration."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/edition-compatibility/inventorykit.png" /><source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="assets/edition-transparent/inventorykit-en.webp" /><img src="assets/edition-compatibility/inventorykit.png" alt="InventoryKit" width="400" title="Reusable library for recording stock movements, reconstructing inventory and analyzing data. It combines event-based SQLite persistence, dynamic queries and data adapters. Its dashboard uses the public API. My contribution to the group project focused on architecture, the query engine and component integration." /></picture></a>
-</p>
-
-**[InventoryKit](https://github.com/MatiasAcunia/inventory-kit)** — Reusable inventory library: stock movements, dynamic queries and analytics.  
-*Python · SQLite · Pandas*
-
-<p align="center">
-<a href="https://github.com/MatiasAcunia/MaccasDSA" title="My own Java data structure implementations to understand representations, operations, invariants and complexity. The project combines abstract data type specifications, JUnit tests and an incremental roadmap. Its goal is to improve my judgment when choosing structures beyond the standard library."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/edition-compatibility/maccasdsa.png" /><source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="assets/edition-transparent/maccasdsa-en.webp" /><img src="assets/edition-compatibility/maccasdsa.png" alt="MaccasDSA" width="400" title="My own Java data structure implementations to understand representations, operations, invariants and complexity. The project combines abstract data type specifications, JUnit tests and an incremental roadmap. Its goal is to improve my judgment when choosing structures beyond the standard library." /></picture></a>
-<a href="https://github.com/MatiasAcunia/ProjectoMongoDB" title="Java console application for students, courses and enrollment using MongoDB. It separates document persistence, business services and user interaction. The project explores data modeling and modular application design outside a relational database."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/edition-compatibility/gestion-academica.png" /><source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="assets/edition-transparent/gestion-academica-en.webp" /><img src="assets/edition-compatibility/gestion-academica.png" alt="Gestión académica" width="400" title="Java console application for students, courses and enrollment using MongoDB. It separates document persistence, business services and user interaction. The project explores data modeling and modular application design outside a relational database." /></picture></a>
-</p>
-
-**[MaccasDSA](https://github.com/MatiasAcunia/MaccasDSA)** — Java data structures, specifications and tests.  
-*Java · Maven · JUnit*  
-**[Gestión académica](https://github.com/MatiasAcunia/ProjectoMongoDB)** — Student, course and enrollment management with MongoDB.  
-*Java · MongoDB · Maven*
-
-<p align="center">
-<a href="https://github.com/MatiasAcunia/proyectoEDA" title="C++ text editor using abstract data types to separate the editor, text, lines and dictionary. Its interfaces build operations from independent modules. The project explores low-level design and uses Make to organize compilation."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/edition-compatibility/editor-texto.png" /><source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="assets/edition-transparent/editor-texto-en.webp" /><img src="assets/edition-compatibility/editor-texto.png" alt="Editor de texto" width="400" title="C++ text editor using abstract data types to separate the editor, text, lines and dictionary. Its interfaces build operations from independent modules. The project explores low-level design and uses Make to organize compilation." /></picture></a>
 <a href="https://github.com/MatiasAcunia/ProyectoUTEC" title="Integrative project automating institutional inquiries with Python and n8n. It combines a document knowledge base, processing and result validation, escalating cases to human review when needed. The repository includes the workflow, design documentation and processor tests."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/edition-compatibility/consultas-utec.png" /><source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="assets/edition-transparent/consultas-utec-en.webp" /><img src="assets/edition-compatibility/consultas-utec.png" alt="Consultas UTEC" width="400" title="Integrative project automating institutional inquiries with Python and n8n. It combines a document knowledge base, processing and result validation, escalating cases to human review when needed. The repository includes the workflow, design documentation and processor tests." /></picture></a>
 </p>
 
-**[Editor de texto](https://github.com/MatiasAcunia/proyectoEDA)** — Modular C++ text editor with abstract data types.  
-*C++ · Make*  
+**[InventoryKit](https://github.com/MatiasAcunia/inventory-kit)** — Reusable inventory library: stock movements, dynamic queries and analytics.  
+*Python · SQLite · Pandas*  
 **[Consultas UTEC](https://github.com/MatiasAcunia/ProyectoUTEC)** — Institutional query automation with Python and n8n.  
 *Python · n8n*
+
+<p align="center">
+<a href="https://github.com/MatiasAcunia/ProjectoMongoDB" title="Java console application for students, courses and enrollment using MongoDB. It separates document persistence, business services and user interaction. The project explores data modeling and modular application design outside a relational database."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/edition-compatibility/gestion-academica.png" /><source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="assets/edition-transparent/gestion-academica-en.webp" /><img src="assets/edition-compatibility/gestion-academica.png" alt="Gestión académica" width="400" title="Java console application for students, courses and enrollment using MongoDB. It separates document persistence, business services and user interaction. The project explores data modeling and modular application design outside a relational database." /></picture></a>
+<a href="https://github.com/MatiasAcunia/proyectoEDA" title="C++ text editor using abstract data types to separate the editor, text, lines and dictionary. Its interfaces build operations from independent modules. The project explores low-level design and uses Make to organize compilation."><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/edition-compatibility/editor-texto.png" /><source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="assets/edition-transparent/editor-texto-en.webp" /><img src="assets/edition-compatibility/editor-texto.png" alt="Editor de texto" width="400" title="C++ text editor using abstract data types to separate the editor, text, lines and dictionary. Its interfaces build operations from independent modules. The project explores low-level design and uses Make to organize compilation." /></picture></a>
+</p>
+
+**[Gestión académica](https://github.com/MatiasAcunia/ProjectoMongoDB)** — Student, course and enrollment management with MongoDB.  
+*Java · MongoDB · Maven*  
+**[Editor de texto](https://github.com/MatiasAcunia/proyectoEDA)** — Modular C++ text editor with abstract data types.  
+*C++ · Make*  
 
 <h2><picture><source type="image/svg+xml" srcset="assets/edition-refined/section-technology-en.svg" /><img src="assets/edition-compatibility/section-technology-en.png" alt="Technical notes" width="840" /></picture></h2>
 
