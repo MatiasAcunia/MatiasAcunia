@@ -18,30 +18,23 @@ Aprendo construyendo proyectos. Intento partir de un problema concreto, diseñar
 
 <p align="center">
 <a href="https://github.com/MatiasAcunia/inventory-kit" title="Biblioteca reutilizable para registrar movimientos de stock, reconstruir existencias y analizar inventarios. Combina persistencia SQLite basada en eventos, consultas dinámicas y adaptadores de datos. El dashboard consume su API pública. Mi aporte al proyecto grupal fue la arquitectura, el motor de consultas y la integración de componentes."><img src="assets/edition-compatibility/inventorykit.png" alt="InventoryKit" width="400" title="Biblioteca reutilizable para registrar movimientos de stock, reconstruir existencias y analizar inventarios. Combina persistencia SQLite basada en eventos, consultas dinámicas y adaptadores de datos. El dashboard consume su API pública. Mi aporte al proyecto grupal fue la arquitectura, el motor de consultas y la integración de componentes." /></a>
-</p>
-
-**[InventoryKit](https://github.com/MatiasAcunia/inventory-kit)** — Biblioteca de inventarios: movimientos de stock, consultas dinámicas y análisis.  
-*Python · SQLite · Pandas*
-
-<p align="center">
-<a href="https://github.com/MatiasAcunia/MaccasDSA" title="Implementaciones propias de estructuras de datos en Java para entender sus representaciones, operaciones, invariantes y complejidad. El proyecto combina especificaciones de tipos abstractos, pruebas con JUnit y una hoja de ruta incremental. Busco mejorar mi criterio para elegir estructuras, más allá de utilizar la biblioteca estándar."><img src="assets/edition-compatibility/maccasdsa.png" alt="MaccasDSA" width="400" title="Implementaciones propias de estructuras de datos en Java para entender sus representaciones, operaciones, invariantes y complejidad. El proyecto combina especificaciones de tipos abstractos, pruebas con JUnit y una hoja de ruta incremental. Busco mejorar mi criterio para elegir estructuras, más allá de utilizar la biblioteca estándar." /></a>
-<a href="https://github.com/MatiasAcunia/ProjectoMongoDB" title="Aplicación de consola en Java para gestionar estudiantes, cursos e inscripciones con MongoDB. Separa la persistencia documental, los servicios de negocio y la interfaz de usuario. El proyecto explora el modelado de datos y la organización modular de una aplicación fuera de una base relacional."><img src="assets/edition-compatibility/gestion-academica.png" alt="Gestión académica" width="400" title="Aplicación de consola en Java para gestionar estudiantes, cursos e inscripciones con MongoDB. Separa la persistencia documental, los servicios de negocio y la interfaz de usuario. El proyecto explora el modelado de datos y la organización modular de una aplicación fuera de una base relacional." /></a>
-</p>
-
-**[MaccasDSA](https://github.com/MatiasAcunia/MaccasDSA)** — Estructuras de datos en Java, especificaciones y pruebas.  
-*Java · Maven · JUnit*  
-**[Gestión académica](https://github.com/MatiasAcunia/ProjectoMongoDB)** — Gestión de estudiantes, cursos e inscripciones con MongoDB.  
-*Java · MongoDB · Maven*
-
-<p align="center">
-<a href="https://github.com/MatiasAcunia/proyectoEDA" title="Editor de texto en C++ que utiliza tipos abstractos de datos para separar editor, texto, líneas y diccionario. Sus interfaces permiten construir operaciones a partir de módulos independientes. El proyecto explora el diseño de bajo nivel y utiliza Make para organizar la compilación."><img src="assets/edition-compatibility/editor-texto.png" alt="Editor de texto" width="400" title="Editor de texto en C++ que utiliza tipos abstractos de datos para separar editor, texto, líneas y diccionario. Sus interfaces permiten construir operaciones a partir de módulos independientes. El proyecto explora el diseño de bajo nivel y utiliza Make para organizar la compilación." /></a>
 <a href="https://github.com/MatiasAcunia/ProyectoUTEC" title="Proyecto integrador de automatización de consultas institucionales con Python y n8n. Combina una base documental, procesamiento y validación de resultados, con derivación a revisión humana cuando corresponde. El repositorio reúne el flujo de trabajo, documentación de diseño y pruebas del procesador."><img src="assets/edition-compatibility/consultas-utec.png" alt="Consultas UTEC" width="400" title="Proyecto integrador de automatización de consultas institucionales con Python y n8n. Combina una base documental, procesamiento y validación de resultados, con derivación a revisión humana cuando corresponde. El repositorio reúne el flujo de trabajo, documentación de diseño y pruebas del procesador." /></a>
 </p>
 
-**[Editor de texto](https://github.com/MatiasAcunia/proyectoEDA)** — Editor modular en C++ con tipos abstractos de datos.  
-*C++ · Make*  
+**[InventoryKit](https://github.com/MatiasAcunia/inventory-kit)** — Biblioteca de inventarios: movimientos de stock, consultas dinámicas y análisis.  
+*Python · SQLite · Pandas*  
 **[Consultas UTEC](https://github.com/MatiasAcunia/ProyectoUTEC)** — Automatización de consultas institucionales con Python y n8n.  
 *Python · n8n*
+
+<p align="center">
+<a href="https://github.com/MatiasAcunia/ProjectoMongoDB" title="Aplicación de consola en Java para gestionar estudiantes, cursos e inscripciones con MongoDB. Separa la persistencia documental, los servicios de negocio y la interfaz de usuario. El proyecto explora el modelado de datos y la organización modular de una aplicación fuera de una base relacional."><img src="assets/edition-compatibility/gestion-academica.png" alt="Gestión académica" width="400" title="Aplicación de consola en Java para gestionar estudiantes, cursos e inscripciones con MongoDB. Separa la persistencia documental, los servicios de negocio y la interfaz de usuario. El proyecto explora el modelado de datos y la organización modular de una aplicación fuera de una base relacional." /></a>
+<a href="https://github.com/MatiasAcunia/proyectoEDA" title="Editor de texto en C++ que utiliza tipos abstractos de datos para separar editor, texto, líneas y diccionario. Sus interfaces permiten construir operaciones a partir de módulos independientes. El proyecto explora el diseño de bajo nivel y utiliza Make para organizar la compilación."><img src="assets/edition-compatibility/editor-texto.png" alt="Editor de texto" width="400" title="Editor de texto en C++ que utiliza tipos abstractos de datos para separar editor, texto, líneas y diccionario. Sus interfaces permiten construir operaciones a partir de módulos independientes. El proyecto explora el diseño de bajo nivel y utiliza Make para organizar la compilación." /></a>
+</p>
+
+**[Gestión académica](https://github.com/MatiasAcunia/ProjectoMongoDB)** — Gestión de estudiantes, cursos e inscripciones con MongoDB.  
+*Java · MongoDB · Maven*  
+**[Editor de texto](https://github.com/MatiasAcunia/proyectoEDA)** — Editor modular en C++ con tipos abstractos de datos.  
+*C++ · Make*  
 
 <h2><img src="assets/edition-compatibility/section-technology.png" alt="Ficha técnica" width="840" /></h2>
 
